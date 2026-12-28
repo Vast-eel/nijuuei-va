@@ -14,7 +14,7 @@ def script_export(game, in_name, out_name):
         if struct.unpack(">I", file.read(4))[0] != 0x4B534431: #check for "KSD1"
             raise Exception("Invalid KSD file.")
 
-        file_size = Path(in_name).stat().st_size
+        file_size = in_name.stat().st_size
         commands = {}
         labels = {}
 
@@ -45,10 +45,8 @@ def script_export(game, in_name, out_name):
                 if buffer != 0x00: # this if clause is only here because of moekan voices really
                     raise Exception("Opcode 0x%02x not found (offset: %08x)" % (buffer, file.tell()))
 
-
-
     if not out_name:
-        out_name = Path(Path.cwd(), "Exported/Ksd", (Path(in_name).stem + ".txt"))
+        out_name = Path("Exported/Ksd", in_name.stem + ".txt")
         Path("Exported/Ksd").mkdir(parents = True, exist_ok = True)
 
     with open(out_name, "w", encoding = "cp932") as output:
@@ -180,7 +178,7 @@ def script_import(game, in_name, out_name, wrap):
         commands[ofs][1] = args
 
     if not out_name:
-        out_name = Path(Path.cwd(), "Imported/Ksd", (Path(in_name).stem + ".ksd"))
+        out_name = Path("Imported/Ksd", in_name.stem + ".ksd")
         Path("Imported/Ksd").mkdir(parents = True, exist_ok = True)
 
     with open(out_name, "wb") as output:
@@ -206,14 +204,14 @@ mode.add_argument("--export", "-e", const=0, dest="mode", action="store_const", 
 mode.add_argument("--import", "-i", const=1, dest="mode", action="store_const", help=".txt -> .ksd")
 parser.add_argument("--game", "-g", required=True, action="store",
                     type=int, choices=range(0, 2), help="0 = Nijuuei, 1 = Nijuubako/Moekan/Moeten")
-parser.add_argument("--wrap", "-w", action="store_true", required=False, help="pass this to add automatic linebreaks (experimental)")
+parser.add_argument("--wrap", "-w", action="store_true", required=False,
+                    help="pass this to add automatic linebreaks (experimental)")
 parser.add_argument("in_name", action="store")
 parser.add_argument("out_name", action="store", nargs='?', const=None,
                     help="outputs to a subfolder in the working directory if not given")
 
 argv = parser.parse_args()
-
-if (argv.mode == 0):
-    script_export(argv.game, argv.in_name, argv.out_name)
+if argv.mode == 0:
+    script_export(argv.game, Path(argv.in_name), argv.out_name)
 else:
-    script_import(argv.game, argv.in_name, argv.out_name, argv.wrap)
+    script_import(argv.game, Path(argv.in_name), argv.out_name, argv.wrap)
