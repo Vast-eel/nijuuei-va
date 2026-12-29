@@ -392,8 +392,8 @@
     jump_choice @6 ◆廊下へ移動
 
 @4
-    jump_branch1 @7 186
-    section_jump_branch1 186
+    jump_true @7 186
+    flag_true 186
 
     nvl_on
     line_set 双厳は大広間で楓玲を探す。
@@ -403,7 +403,7 @@
     jump_auto @8
 
 @7
-    section_jump_branch1 187
+    flag_true 187
 
     nvl_on
     line_set やはり大広間にはいないようだ。
@@ -412,8 +412,8 @@
     jump_auto @8
 
 @5
-    jump_branch1 @9 188
-    section_jump_branch1 188
+    jump_true @9 188
+    flag_true 188
 
     nvl_on
     line_set 大広間の障子を開けると外が見える。
@@ -428,7 +428,7 @@
     jump_auto @8
 
 @9
-    section_jump_branch1 189
+    flag_true 189
 
     nvl_on
     line_set 大広間の障子を開け外を確認するが、
@@ -450,8 +450,8 @@
     jump_choice @6 ◆廊下へ移動
 
 @10
-    jump_branch1 @13 190
-    section_jump_branch1 190
+    jump_true @13 190
+    flag_true 190
 
     nvl_on
     line_set 双厳は部屋を見渡す。
@@ -465,7 +465,7 @@
     jump_auto @14
 
 @13
-    section_jump_branch1 191
+    flag_true 191
 
     nvl_on
     line_set 双厳はまた部屋を見渡した。
@@ -478,8 +478,8 @@
     jump_auto @14
 
 @11
-    jump_branch1 @15 192
-    section_jump_branch1 192
+    jump_true @15 192
+    flag_true 192
 
     nvl_on
     line_set 押入をあけ中を確認するが、楓玲の姿は見えない。
@@ -492,7 +492,7 @@
     jump_auto @14
 
 @15
-    section_jump_branch1 193
+    flag_true 193
 
     nvl_on
     line_set 押入を双厳はあける。
@@ -511,8 +511,8 @@
     jump_auto @14
 
 @12
-    jump_branch1 @16 194
-    section_jump_branch1 194
+    jump_true @16 194
+    flag_true 194
 
     nvl_on
     line_set 障子を開けると外がみえる。
@@ -525,7 +525,7 @@
     jump_auto @14
 
 @16
-    section_jump_branch1 195
+    flag_true 195
 
     nvl_on
     line_set 障子を開けると外がみえる。
@@ -543,20 +543,20 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @17 187
-    jump_branch2 @17 189
-    jump_branch2 @17 191
-    jump_branch2 @17 193
-    jump_branch2 @17 195
-    jump_branch2 @17 197
-    jump_branch2 @17 200
-    jump_branch2 @17 203
-    jump_branch2 @17 205
+    jump_false @17 187
+    jump_false @17 189
+    jump_false @17 191
+    jump_false @17 193
+    jump_false @17 195
+    jump_false @17 197
+    jump_false @17 200
+    jump_false @17 203
+    jump_false @17 205
     jump_auto @18
 
 @17
-    jump_branch1 @19 196
-    section_jump_branch1 196
+    jump_true @19 196
+    flag_true 196
 
     kgd_layer3_set 0 Kgd\Mi_005.kgd
     kgd_layer3_param 0 152 0 0 0 496 600
@@ -676,7 +676,7 @@
     jump_auto @20
 
 @19
-    section_jump_branch1 197
+    flag_true 197
 
     name_set 双厳
     line_set 「くそっ・・・」
@@ -800,9 +800,9 @@
     jump_choice @6 ◆廊下へ移動
 
 @25
-    jump_branch1 @28 199
-    jump_branch1 @29 198
-    section_jump_branch1 198
+    jump_true @28 199
+    jump_true @29 198
+    flag_true 198
 
     nvl_on
     line_set 双厳は庭の敷地内を探す。
@@ -816,7 +816,7 @@
     jump_auto @30
 
 @29
-    section_jump_branch1 199
+    flag_true 199
 
     nvl_on
     line_set 双厳はもう一度、庭の敷地内を探してみる。
@@ -835,7 +835,7 @@
     jump_auto @30
 
 @28
-    section_jump_branch1 200
+    flag_true 200
 
     nvl_on
     line_set もう一度双厳は庭の敷地内を探してみる。
@@ -850,9 +850,9 @@
     jump_auto @30
 
 @26
-    jump_branch1 @31 202
-    jump_branch1 @32 201
-    section_jump_branch1 201
+    jump_true @31 202
+    jump_true @32 201
+    flag_true 201
 
     nvl_on
     line_set そう言えば命が屋根の上に登ってた事があったな・・・。
@@ -866,7 +866,7 @@
     jump_auto @30
 
 @32
-    section_jump_branch1 202
+    flag_true 202
 
     nvl_on
     line_set 双厳はもう一度蔵の屋根を見ていく。
@@ -880,7 +880,7 @@
     jump_auto @30
 
 @31
-    section_jump_branch1 203
+    flag_true 203
 
     nvl_on
     line_set 双厳はもう一度蔵の屋根を見ていく。
@@ -899,8 +899,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @33 204
-    section_jump_branch1 204
+    jump_true @33 204
+    flag_true 204
 
     nvl_on
     line_set 蔵の中にはイルとスイがいつも通りいる。
@@ -1017,7 +1017,7 @@
     jump_auto @34
 
 @33
-    section_jump_branch1 205
+    flag_true 205
 
     kgd_layer3_set 1 Kgd\Ky_007.kgd
     kgd_layer3_param 1 158 0 0 0 584 600
@@ -1062,10 +1062,10 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch1 @35 206
-    section_jump_branch1 206
+    jump_true @35 206
+    flag_true 206
 
     kgd_layer3_set 0 Kgd\Jy_005.kgd
     kgd_layer3_param 0 100 0 0 0 600 600
@@ -1111,7 +1111,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @39 19
+    jump_false @39 19
     nvl_on
     line_set 「急がなければ・・・」
 
@@ -1135,7 +1135,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
     nvl_on
     line_set 「楓玲が危ない・・・」
@@ -1163,9 +1163,9 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 207
+    flag_true 207
 
-    jump_branch2 @44 19
+    jump_false @44 19
     name_set 双厳
     line_set 「こっちの方向じゃないだろ」
 
@@ -1185,7 +1185,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
     name_set 双厳
     line_set 「こんなところに用はないだろ」
@@ -1199,7 +1199,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @48 207
+    jump_false @48 207
     name_set 十兵衛
     line_set 「こっちではないだろう！」
     line_set 「なにをしているんだ！」
@@ -1222,7 +1222,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 207
+    flag_false 207
 
     name_set 十兵衛
     line_set 「いい加減にしろ」

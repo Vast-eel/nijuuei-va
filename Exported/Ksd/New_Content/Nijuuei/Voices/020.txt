@@ -942,7 +942,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @6 95
+    jump_true @6 95
     name_set 双厳
     line_set 「・・・」
 
@@ -972,9 +972,9 @@
     adv_on
 
 @14
-    jump_branch2 @7 92
-    jump_branch2 @7 93
-    jump_branch2 @7 94
+    jump_false @7 92
+    jump_false @7 93
+    jump_false @7 94
     jump_auto @8
 
 @7
@@ -984,8 +984,8 @@
     jump_choice @12 ◆森林へ移動
 
 @9
-    jump_branch1 @13 92
-    section_jump_branch1 92
+    jump_true @13 92
+    flag_true 92
 
     nvl_on
     line_set 遺跡の周りを見渡すがこの遺跡以外は特に何も無い。
@@ -998,8 +998,8 @@
     jump_auto @14
 
 @10
-    jump_branch1 @13 93
-    section_jump_branch1 93
+    jump_true @13 93
+    flag_true 93
 
     nvl_on
     line_set 双厳は遺跡の外壁を辿って行く。
@@ -1014,8 +1014,8 @@
     jump_auto @14
 
 @11
-    jump_branch1 @13 94
-    section_jump_branch1 94
+    jump_true @13 94
+    flag_true 94
 
     kgd_layer1_set 1 Kgd\Be_017.kgd
     kgd_layer1_fx 6
@@ -1045,7 +1045,7 @@
     jump_auto @14
 
 @8
-    section_jump_branch1 95
+    flag_true 95
 
     name_set 女の声
     sfx_set 2 Vox\5199.wav
@@ -1216,11 +1216,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @15 100
-    jump_branch1 @16 99
-    jump_branch1 @15 96
-    jump_branch2 @15 95
-    section_jump_branch1 96
+    jump_true @15 100
+    jump_true @16 99
+    jump_true @15 96
+    jump_false @15 95
+    flag_true 96
 
     nvl_on
     line_set 桔梗と別れた双厳。
@@ -1344,7 +1344,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
     music_stop
-    section_jump_branch1 100
+    flag_true 100
 
     nvl_on
     line_set 「・・・？」
@@ -2435,12 +2435,12 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @21 97
-    jump_branch2 @21 96
+    jump_true @21 97
+    jump_false @21 96
     kgd_layer3_set 0 Kgd\Sa_009.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
     kgd_layer3_display 0
-    section_jump_branch1 97
+    flag_true 97
 
     nvl_on
     line_set 海岸に出ると、そこに紗枝の姿を見る。
@@ -2585,7 +2585,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
 @40
     jump_choice @25 ◆登る
@@ -2597,11 +2597,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @27 101
-    jump_branch1 @28 99
-    jump_branch2 @28 98
+    jump_true @27 101
+    jump_true @28 99
+    jump_false @28 98
     music_play 4
-    section_jump_branch1 99
+    flag_true 99
 
     name_set 双厳
     line_set 「おい」
@@ -2772,13 +2772,13 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch1 @29 101
-    jump_branch1 @30 100
-    jump_branch1 @29 277
-    jump_branch2 @29 97
-    section_jump_branch1 277
+    jump_true @29 101
+    jump_true @30 100
+    jump_true @29 277
+    jump_false @29 97
+    flag_true 277
 
     kgd_layer3_set 0 Kgd\Mi_002.kgd
     kgd_layer3_param 0 152 0 0 0 496 600
@@ -3024,7 +3024,7 @@
     kgd_layer3_param 0 216 0 0 0 368 600
     kgd_layer3_display 0
     music_play 18
-    section_jump_branch1 101
+    flag_true 101
 
     name_set 幽香
     line_set 「・・・」
@@ -3074,9 +3074,9 @@
     jump_choice @31 ◆村への道へ移動
 
 @25
-    jump_branch1 @32 286
-    jump_branch1 @33 98
-    jump_branch1 @34 277
+    jump_true @32 286
+    jump_true @33 98
+    jump_true @34 277
 
 @33
     kgd_layer1_set 1 Kgd\Be_008.kgd
@@ -3095,12 +3095,12 @@
     kgd_layer2_clear
 
 @35
-    jump_branch1 @36 98
-    jump_branch2 @36 277
+    jump_true @36 98
+    jump_false @36 277
 
 @34
-    section_jump_branch1 98
-    section_jump_branch1 286
+    flag_true 98
+    flag_true 286
 
     kgd_layer1_set 1 Kgd\Be_011.kgd
     kgd_layer1_fx 6
@@ -3203,18 +3203,18 @@
     jump_choice @38 ◆降りる
 
 @37
-    jump_branch1 @39 286
-    section_jump_branch1 286
+    jump_true @39 286
+    flag_true 286
 
     jump_auto @25
 
 @39
-    section_jump_branch2 286
+    flag_false 286
 
     jump_auto @25
 
 @38
-    section_jump_branch2 286
+    flag_false 286
 
     kgd_layer1_set 1 Kgd\W_002.kgd
     kgd_layer1_fadein

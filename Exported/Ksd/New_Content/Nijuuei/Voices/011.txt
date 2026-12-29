@@ -44,7 +44,7 @@
     kgd_layer1_clear 0
     wait 2000
 
-    jump_branch2 @0 24
+    jump_false @0 24
     nvl_on
     line_set 「・・・」
     line_set 「・・・・・・」
@@ -167,7 +167,7 @@
 @3
     affection_plus 0
 
-    jump_branch1 @4 23
+    jump_true @4 23
     gallery_unlock 106
     ksd_set Ksd\106.ksd
 
@@ -181,7 +181,7 @@
     jump_auto @1
 
 @4
-    jump_branch1 @5 42
+    jump_true @5 42
     gallery_unlock 107
     ksd_set Ksd\107.ksd
 
@@ -313,11 +313,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @8 46
+    jump_true @8 46
     kgd_layer3_set 0 Kgd\Sh_001.kgd
     kgd_layer3_param 0 48 0 0 0 704 600
     kgd_layer3_display 0
-    section_jump_branch1 46
+    flag_true 46
 
     name_set 志乃
     sfx_set 2 Vox\6282.wav
@@ -518,12 +518,12 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @9 47
-    jump_branch2 @9 46
+    jump_true @9 47
+    jump_false @9 46
     kgd_layer3_set 0 Kgd\Fu_009.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
     kgd_layer3_display 0
-    section_jump_branch1 47
+    flag_true 47
     pis_set 29 0
 
     name_set 楓玲
@@ -974,9 +974,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @16 48
-    jump_branch2 @16 267
-    section_jump_branch1 48
+    jump_true @16 48
+    jump_false @16 267
+    flag_true 48
 
     nvl_on
     line_set 港には舟が止まっている。
@@ -1024,14 +1024,14 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @21 49
-    jump_branch2 @21 268
+    jump_true @21 49
+    jump_false @21 268
     kgd_layer3_set 0 Kgd\Fu_001.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
     kgd_layer3_display 0
-    section_jump_branch1 49
+    flag_true 49
 
     name_set 楓玲
     sfx_set 2 Vox\6348.wav
@@ -1429,11 +1429,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @24 50
-    jump_branch1 @25 49
-    jump_branch1 @24 268
-    jump_branch2 @24 48
-    section_jump_branch1 268
+    jump_true @24 50
+    jump_true @25 49
+    jump_true @24 268
+    jump_false @24 48
+    flag_true 268
 
     name_set 声
     sfx_set 2 Vox\6228.wav
@@ -1525,7 +1525,7 @@
     jump_auto @24
 
 @25
-    section_jump_branch1 50
+    flag_true 50
 
     nvl_on
     line_set 「・・・」
@@ -1788,9 +1788,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @29 51
-    jump_branch2 @29 50
-    section_jump_branch1 51
+    jump_true @29 51
+    jump_false @29 50
+    flag_true 51
 
     nvl_on
     line_set 山道から一人の女が歩いてくる。
@@ -2108,9 +2108,9 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @31 50
+    jump_true @31 50
 
 @35
     jump_choice @32 ◆登る
@@ -2137,7 +2137,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
     jump_choice @33 ◆山道へ移動
     jump_choice @7 ◆屋敷内へ移動
@@ -2149,9 +2149,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @36 267
-    jump_branch2 @36 47
-    section_jump_branch1 267
+    jump_true @36 267
+    jump_false @36 47
+    flag_true 267
 
     kgd_layer3_set 0 Kgd\Ma_002.kgd
     kgd_layer3_param 0 252 0 0 0 296 600

@@ -10,7 +10,7 @@
     wait 2000
     sfx_stop 0
 
-    jump_branch2 @0 24
+    jump_false @0 24
     nvl_on
     line_set 「・・・」
     line_set 「・・・・・・」
@@ -134,7 +134,7 @@
 @3
     affection_plus 0
 
-    jump_branch1 @4 23
+    jump_true @4 23
     gallery_unlock 106
     ksd_set Ksd\106.ksd
 
@@ -252,11 +252,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @6 35
+    jump_true @6 35
     kgd_layer3_set 0 Kgd\Sh_001.kgd
     kgd_layer3_param 0 48 0 0 0 704 600
     kgd_layer3_display 0
-    section_jump_branch1 35
+    flag_true 35
 
     name_set 志乃
     sfx_set 2 Vox\6540.wav
@@ -694,11 +694,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @7 40
-    jump_branch1 @8 38
-    jump_branch1 @7 36
-    jump_branch2 @7 35
-    section_jump_branch1 36
+    jump_true @7 40
+    jump_true @8 38
+    jump_true @7 36
+    jump_false @7 35
+    flag_true 36
 
     nvl_on
     line_set 海岸はあいかわらず天気がいいものの、やはり肌寒かった。
@@ -980,7 +980,7 @@
     jump_choice @9 ◆このまま聞き耳をたてる
 
 @9
-    section_jump_branch1 40
+    flag_true 40
 
     name_set 村人
     line_set 「そうだな・・・」
@@ -1014,9 +1014,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @13 266
-    jump_branch2 @13 40
-    section_jump_branch1 266
+    jump_true @13 266
+    jump_false @13 40
+    flag_true 266
 
     name_set 双厳
     line_set 「・・・」
@@ -1224,8 +1224,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @15 36
-    jump_branch1 @15 37
+    jump_false @15 36
+    jump_true @15 37
     nvl_on
     line_set 港の岸壁にはあの奇妙な葦の舟が横付けされている。
     nvl_line_clear
@@ -1297,7 +1297,7 @@
 
     kgd_layer3_fadeout 0
     kgd_layer3_clear 0
-    section_jump_branch1 37
+    flag_true 37
 
 @15
     jump_choice @10 ◆村へ移動
@@ -1308,10 +1308,10 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @16 38
-    jump_branch2 @16 37
+    jump_true @16 38
+    jump_false @16 37
     nvl_on
     line_set 村はあいかわらず寂れていて人影もない。
     line_set というよりは・・・、
@@ -1350,7 +1350,7 @@
     kgd_layer3_set 0 Kgd\Fu_005.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
     kgd_layer3_display 0
-    section_jump_branch1 38
+    flag_true 38
 
     name_set 少女
     sfx_set 2 Vox\6657.wav
@@ -1777,8 +1777,8 @@
     line_set 「・・・」
     line_set 「あれが新しい用心棒か・・・」
     line_set 「なんであんなの雇うんだ・・・」
-    section_jump_branch1 38
-    section_jump_branch1 39
+    flag_true 38
+    flag_true 39
 
 @16
     jump_choice @21 ◆屋敷前への道へ移動
@@ -1790,14 +1790,14 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch1 @22 41
-    jump_branch2 @22 266
+    jump_true @22 41
+    jump_false @22 266
     kgd_layer3_set 0 Kgd\Sa_001.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
     kgd_layer3_display 0
-    section_jump_branch1 41
+    flag_true 41
 
     name_set 紗枝
     sfx_set 2 Vox\6700.wav
@@ -1857,7 +1857,7 @@
     line_set 「双厳さまもおあいになられないのですか？」
     sfx_stop 2
 
-    jump_branch1 @23 39
+    jump_true @23 39
     name_set 双厳
     line_set 「先ほど村の四つ辻ですれ違った」
 
@@ -1921,8 +1921,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @26 41
-    jump_branch2 @27 39
+    jump_false @26 41
+    jump_false @27 39
     kgd_layer3_set 0 Kgd\Fu_008.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
     kgd_layer3_display 0
@@ -2615,7 +2615,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
 @35
     jump_choice @33 ◆登る

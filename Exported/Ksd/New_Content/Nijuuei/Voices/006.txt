@@ -6,11 +6,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @1 62
+    jump_true @1 62
     kgd_layer3_set 0 Kgd\Sa_001.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
     kgd_layer3_display 0
-    section_jump_branch1 62
+    flag_true 62
 
     name_set 紗枝
     sfx_set 2 Vox\6827.wav
@@ -804,12 +804,12 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @8 62
-    jump_branch1 @8 30
-    jump_branch1 @9 29
-    jump_branch1 @8 26
-    jump_branch1 @8 287
-    section_jump_branch1 287
+    jump_false @8 62
+    jump_true @8 30
+    jump_true @9 29
+    jump_true @8 26
+    jump_true @8 287
+    flag_true 287
 
     nvl_on
     line_set 双厳は海岸につく。
@@ -845,16 +845,16 @@
     jump_auto @8
 
 @8
-    jump_branch2 @10 62
-    jump_branch1 @11 26
+    jump_false @10 62
+    jump_true @11 26
     jump_choice @12 ◆見る
     jump_choice @13 ◆村へ移動
     jump_choice @14 ◆港へ移動
     jump_choice @15 ◆物見やぐらへ移動
 
 @11
-    jump_branch2 @16 27
-    jump_branch2 @16 28
+    jump_false @16 27
+    jump_false @16 28
     jump_auto @10
     nvl_line_clear
 
@@ -872,7 +872,7 @@
     jump_choice @15 ◆物見やぐらへ移動
 
 @12
-    section_jump_branch1 26
+    flag_true 26
 
     nvl_on
     line_set 「・・・」
@@ -943,8 +943,8 @@
     jump_auto @8
 
 @17
-    jump_branch1 @19 27
-    section_jump_branch1 27
+    jump_true @19 27
+    flag_true 27
 
     nvl_on
     line_set 「他に異常は・・・」
@@ -994,8 +994,8 @@
     jump_auto @8
 
 @18
-    jump_branch1 @20 28
-    section_jump_branch1 28
+    jump_true @20 28
+    flag_true 28
 
     nvl_on
     line_set 「魚が打ちあげられる・・・」
@@ -1470,7 +1470,7 @@
     line_set 紗枝も志乃も海岸から消えた・・・。
 
     adv_on
-    section_jump_branch1 30
+    flag_true 30
 
     jump_auto @8
 
@@ -1488,10 +1488,10 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @25 27
-    jump_branch2 @25 28
-    jump_branch1 @25 29
-    section_jump_branch1 29
+    jump_false @25 27
+    jump_false @25 28
+    jump_true @25 29
+    flag_true 29
 
     kgd_layer2_set 1 Kgd\B_081.kgd
     kgd_layer2_crossfade 0
@@ -1646,14 +1646,14 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
 @32
     jump_choice @26 ◆登る
     jump_choice @27 ◆山道へ移動
 
 @26
-    jump_branch1 @28 30
+    jump_true @28 30
     kgd_layer1_set 1 Kgd\Be_002.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
@@ -1673,7 +1673,7 @@
     kgd_layer1_set 0 Kgd\Be_005.kgd
     kgd_layer1_display
     kgd_layer1_fx 1
-    section_jump_branch1 31
+    flag_true 31
 
     nvl_on
     line_set 大岩から見る風景はいつ見ても絶景であった。
@@ -1780,7 +1780,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
     jump_choice @27 ◆山道へ移動
     jump_choice @7 ◆屋敷内へ移動
@@ -1800,7 +1800,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
     jump_choice @35 ◆屋敷前への道へ移動
     jump_choice @24 ◆海岸へ移動

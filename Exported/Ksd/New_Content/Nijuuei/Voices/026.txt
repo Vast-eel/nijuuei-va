@@ -37,9 +37,9 @@
     line_set 「それは一つで結ばれる気がする・・・」
 
 @6
-    jump_branch2 @0 151
-    jump_branch2 @0 152
-    jump_branch2 @0 153
+    jump_false @0 151
+    jump_false @0 152
+    jump_false @0 153
     jump_auto @1
 
 @0
@@ -48,8 +48,8 @@
     jump_choice @4 ◆儀式について考える
 
 @2
-    jump_branch1 @5 151
-    section_jump_branch1 151
+    jump_true @5 151
+    flag_true 151
 
     nvl_on
     line_set 「ひどいものだった・・・」
@@ -145,8 +145,8 @@
     jump_auto @6
 
 @3
-    jump_branch1 @7 152
-    section_jump_branch1 152
+    jump_true @7 152
+    flag_true 152
 
     name_set 双厳
     line_set 「この島では、ヒルコを”水蛭子”とだけでなく”干る子”もしくは”日流子”という太陽神として」
@@ -205,8 +205,8 @@
     jump_auto @6
 
 @4
-    jump_branch1 @8 153
-    section_jump_branch1 153
+    jump_true @8 153
+    flag_true 153
 
     name_set 双厳
     line_set 「そういえば・・・」
@@ -255,7 +255,7 @@
     jump_auto @6
 
 @13
-    jump_branch1 @9 286
+    jump_true @9 286
     kgd_layer1_set 1 Kgd\Be_008.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
@@ -276,18 +276,18 @@
     jump_choice @11 ◆降りる
 
 @10
-    jump_branch1 @12 286
-    section_jump_branch1 286
+    jump_true @12 286
+    flag_true 286
 
     jump_auto @13
 
 @12
-    section_jump_branch2 286
+    flag_false 286
 
     jump_auto @13
 
 @11
-    section_jump_branch2 286
+    flag_false 286
 
     kgd_layer1_set 1 Kgd\W_004.kgd
     kgd_layer1_fadein
@@ -303,11 +303,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @15 168
-    jump_branch1 @16 167
-    jump_branch1 @17 166
-    jump_branch1 @16 154
-    section_jump_branch1 154
+    jump_true @15 168
+    jump_true @16 167
+    jump_true @17 166
+    jump_true @16 154
+    flag_true 154
 
     nvl_on
     line_set 「・・・」
@@ -501,7 +501,7 @@
     jump_auto @16
 
 @17
-    section_jump_branch1 167
+    flag_true 167
 
     name_set 双厳
     line_set 「・・・」
@@ -835,9 +835,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @27 154
-    jump_branch1 @27 155
-    section_jump_branch1 155
+    jump_false @27 154
+    jump_true @27 155
+    flag_true 155
 
     kgd_layer3_set 0 Kgd\Ky_007.kgd
     kgd_layer3_param 0 108 0 0 0 584 600
@@ -1664,17 +1664,17 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @30 155
-    jump_branch1 @30 174
+    jump_false @30 155
+    jump_true @30 174
     nvl_on
     line_set 双厳は自室に戻り考えを整理する事にした。
 
     adv_on
 
 @36
-    jump_branch2 @31 156
-    jump_branch2 @31 157
-    section_jump_branch1 174
+    jump_false @31 156
+    jump_false @31 157
+    flag_true 174
 
     jump_auto @32
 
@@ -1683,8 +1683,8 @@
     jump_choice @34 ◆島の儀式について考える
 
 @33
-    jump_branch1 @35 156
-    section_jump_branch1 156
+    jump_true @35 156
+    flag_true 156
 
     nvl_on
     line_set 「桔梗のおかげでかなりの事がわかってきた」
@@ -1710,8 +1710,8 @@
     jump_auto @36
 
 @34
-    jump_branch1 @37 157
-    section_jump_branch1 157
+    jump_true @37 157
+    flag_true 157
 
     nvl_on
     line_set 桔梗の話だと、儀式には表の部と裏の部があり、それが各六日間、計十二日間行われるらしい。
@@ -1950,14 +1950,14 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @38 279
-    jump_branch1 @39 161
-    jump_branch1 @38 159
-    jump_branch2 @38 158
+    jump_true @38 279
+    jump_true @39 161
+    jump_true @38 159
+    jump_false @38 158
     kgd_layer3_set 0 Kgd\Ro_004.kgd
     kgd_layer3_param 0 116 0 0 0 568 600
     kgd_layer3_display 0
-    section_jump_branch1 159
+    flag_true 159
 
     nvl_on
     line_set 「・・・」
@@ -1973,7 +1973,7 @@
     jump_auto @38
 
 @39
-    section_jump_branch1 279
+    flag_true 279
 
     nvl_on
     line_set 海岸には命がいる。
@@ -2152,11 +2152,11 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch2 @44 274
-    jump_branch1 @44 160
-    section_jump_branch1 160
+    jump_false @44 274
+    jump_true @44 160
+    flag_true 160
 
     kgd_layer3_set 0 Kgd\Ay_005.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
@@ -2243,7 +2243,7 @@
     kgd_layer3_fadeout 0
     kgd_layer3_clear 0
 
-    jump_branch2 @44 58
+    jump_false @44 58
     kgd_layer3_set 0 Kgd\Ay_001.kgd
     kgd_layer3_display 0
 
@@ -2359,11 +2359,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @49 161
-    jump_branch1 @50 160
-    jump_branch1 @49 274
-    jump_branch2 @49 159
-    section_jump_branch1 274
+    jump_true @49 161
+    jump_true @50 160
+    jump_true @49 274
+    jump_false @49 159
+    flag_true 274
 
     nvl_on
     line_set 双厳はそこで意外な少女と会う。
@@ -2430,7 +2430,7 @@
     jump_auto @49
 
 @50
-    section_jump_branch1 161
+    flag_true 161
 
     kgd_layer3_set 0 Kgd\Ho_001.kgd
     kgd_layer3_param 0 164 0 0 0 472 600
@@ -2565,9 +2565,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @51 162
-    jump_branch2 @51 279
-    section_jump_branch1 162
+    jump_true @51 162
+    jump_false @51 279
+    flag_true 162
 
     nvl_on
     line_set 双厳は気に掛かっている事を確かめるべく、この場を訪れていた。
@@ -2631,9 +2631,9 @@
     kgd_layer1_fadein
     kgd_layer2_clear
 
-    jump_branch2 @53 162
-    jump_branch1 @53 163
-    section_jump_branch1 163
+    jump_false @53 162
+    jump_true @53 163
+    flag_true 163
 
     name_set 双厳
     line_set 「この遺跡に刻まれている絵も、まだ謎のままだったな・・・」
@@ -2694,8 +2694,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @56 163
-    jump_branch1 @57 165
+    jump_false @56 163
+    jump_true @57 165
     name_set 双厳
     line_set 「・・・」
 
@@ -2739,7 +2739,7 @@
     line_set 「ふむ」
 
 @61
-    jump_branch1 @58 164
+    jump_true @58 164
     jump_choice @59 ◆見る
     nvl_line_clear
 
@@ -2747,7 +2747,7 @@
     jump_choice @60 ◆調べる
 
 @59
-    section_jump_branch1 164
+    flag_true 164
     line_set 「・・・」
     line_set 「・・・・・・」
     line_set 「・・・・・・・・・」
@@ -2756,7 +2756,7 @@
     jump_auto @61
 
 @60
-    section_jump_branch1 165
+    flag_true 165
 
     nvl_on
     line_set 双厳はその掛け軸をめくってみる。
@@ -2818,8 +2818,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @63 166
-    section_jump_branch1 166
+    jump_true @63 166
+    flag_true 166
 
     name_set 双厳
     line_set 「・・・」
@@ -3114,9 +3114,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @64 167
-    jump_branch1 @64 168
-    section_jump_branch1 168
+    jump_false @64 167
+    jump_true @64 168
+    flag_true 168
 
     kgd_layer3_set 0 Kgd\Jy_007.kgd
     kgd_layer3_param 0 100 0 0 0 600 600
@@ -3297,9 +3297,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @14 174
-    jump_branch1 @14 158
-    section_jump_branch1 158
+    jump_false @14 174
+    jump_true @14 158
+    flag_true 158
 
     nvl_on
     line_set 北条が大岩にいる。

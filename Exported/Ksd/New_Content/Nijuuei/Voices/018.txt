@@ -11,10 +11,10 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @1 86
-    section_jump_branch1 86
+    jump_true @1 86
+    flag_true 86
 
     nvl_on
     line_set 知っている顔を見つけ、双厳は立ち止まる。
@@ -179,7 +179,7 @@
     jump_auto @1
 
 @2
-    section_jump_branch1 87
+    flag_true 87
 
     kgd_layer3_set 0 Kgd\Sa_004.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
@@ -228,12 +228,12 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @9 90
-    jump_branch1 @10 89
-    jump_branch1 @9 88
-    jump_branch2 @9 87
-    jump_branch2 @9 86
-    section_jump_branch1 88
+    jump_true @9 90
+    jump_true @10 89
+    jump_true @9 88
+    jump_false @9 87
+    jump_false @9 86
+    flag_true 88
 
     nvl_on
     line_set 誰もいない海岸へとやってくる。
@@ -573,7 +573,7 @@
     game_over
 
 @10
-    section_jump_branch1 90
+    flag_true 90
 
     kgd_layer2_set 1 Kgd\B_087.kgd
     kgd_layer2_crossfade 0
@@ -629,11 +629,11 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @0 89
-    jump_branch2 @0 86
-    section_jump_branch1 89
+    jump_true @0 89
+    jump_false @0 86
+    flag_true 89
 
     name_set 双厳
     line_set 「何か見えるか？」
@@ -833,9 +833,9 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch2 @25 90
+    jump_false @25 90
     kgd_layer3_set 0 Kgd\Fu_002.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
     kgd_layer3_display 0

@@ -175,10 +175,10 @@
     music_play 10
 
 @7
-    jump_branch2 @0 123
-    jump_branch2 @0 76
-    jump_branch2 @0 77
-    jump_branch2 @0 78
+    jump_false @0 123
+    jump_false @0 76
+    jump_false @0 77
+    jump_false @0 78
     jump_auto @1
 
 @0
@@ -188,8 +188,8 @@
     jump_choice @5 ◆骨のない子供の事を考える
 
 @2
-    jump_branch1 @6 76
-    section_jump_branch1 76
+    jump_true @6 76
+    flag_true 76
 
     nvl_on
     kgd_layer3_set 0 Kgd\Jy_009.kgd
@@ -237,8 +237,8 @@
     jump_auto @7
 
 @3
-    jump_branch1 @8 77
-    section_jump_branch1 77
+    jump_true @8 77
+    flag_true 77
 
     nvl_on
     kgd_layer3_set 0 Kgd\En_018.kgd
@@ -266,8 +266,8 @@
     jump_auto @7
 
 @4
-    jump_branch1 @9 78
-    section_jump_branch1 78
+    jump_true @9 78
+    flag_true 78
     line_set 「あの女・・・」
 
     nvl_on
@@ -306,8 +306,8 @@
     jump_auto @7
 
 @5
-    jump_branch1 @10 123
-    section_jump_branch1 123
+    jump_true @10 123
+    flag_true 123
 
     nvl_on
     kgd_layer3_set 0 Kgd\En_022.kgd
@@ -404,8 +404,8 @@
     kgd_layer2_fade_unk 1
     music_play 4
 
-    jump_branch1 @11 75
-    section_jump_branch1 75
+    jump_true @11 75
+    flag_true 75
 
     nvl_on
     line_set 双厳は庭をぬけて蔵の前に出た。
@@ -2528,7 +2528,7 @@
     gallery_unlock 105
     ksd_set Ksd\105.ksd
 
-    jump_branch2 @16 285
+    jump_false @16 285
     nvl_on
     line_set ■■■■■■■■■　Ｅ　Ｎ　Ｄ　■■■■■■■■
 

@@ -50,9 +50,9 @@
     line_set この島に存在するあらゆるものの中でもっとも巨大であった大岩は、高く空に浮かびあがっている。
 
     adv_on
-    jump_branch1 @0 255
-    jump_branch1 @1 256
-    jump_branch1 @2 257
+    jump_true @0 255
+    jump_true @1 256
+    jump_true @2 257
 
 @0
     name_set 桔梗
@@ -145,9 +145,9 @@
     name_set 双厳
     line_set 「く、くそ・・・」
 
-    jump_branch1 @4 255
-    jump_branch1 @5 256
-    jump_branch1 @6 257
+    jump_true @4 255
+    jump_true @5 256
+    jump_true @6 257
 
 @4
     name_set 桔梗
@@ -254,7 +254,7 @@
     kgd_layer3_fadeout 0
     kgd_layer3_clear 0
 
-    jump_branch2 @8 255
+    jump_false @8 255
     name_set 桔梗
     sfx_set 2 Vox\1240.wav
     sfx_play 2
@@ -326,9 +326,9 @@
     line_set 双厳には、この十兵衛の言葉の意味が理解できない。
 
     adv_on
-    jump_branch1 @9 255
-    jump_branch1 @10 256
-    jump_branch1 @11 257
+    jump_true @9 255
+    jump_true @10 256
+    jump_true @11 257
 
 @9
     name_set 桔梗
@@ -386,9 +386,9 @@
     line_set 「へへへへへ・・・」
     line_set 「元気なのはおめぇだけだ・・・」
 
-    jump_branch1 @13 255
-    jump_branch1 @14 256
-    jump_branch1 @15 257
+    jump_true @13 255
+    jump_true @14 256
+    jump_true @15 257
 
 @13
     nvl_on
@@ -447,9 +447,9 @@
     line_set 「あの嬢ちゃん達を守ってやってくれ・・・」
     line_set 「な・・・双厳・・・」
 
-    jump_branch1 @17 255
-    jump_branch1 @18 256
-    jump_branch1 @19 257
+    jump_true @17 255
+    jump_true @18 256
+    jump_true @19 257
 
 @17
     name_set 桔梗
@@ -789,9 +789,9 @@
     name_set 無影
     line_set 「チッ・・・」
 
-    jump_branch1 @21 255
-    jump_branch1 @22 256
-    jump_branch1 @23 257
+    jump_true @21 255
+    jump_true @22 256
+    jump_true @23 257
 
 @21
     name_set 桔梗
@@ -882,9 +882,9 @@
     name_set 十兵衛
     line_set 「そういう事か！」
 
-    jump_branch1 @25 255
-    jump_branch1 @26 256
-    jump_branch1 @27 257
+    jump_true @25 255
+    jump_true @26 256
+    jump_true @27 257
 
 @25
     name_set 桔梗
@@ -3757,9 +3757,9 @@
     line_set お互いが悪態をつきながら対峙する最中、それは突然起こった。
 
     adv_on
-    jump_branch1 @48 255
-    jump_branch1 @49 256
-    jump_branch1 @50 257
+    jump_true @48 255
+    jump_true @49 256
+    jump_true @50 257
 
 @48
     name_set 桔梗
@@ -3827,9 +3827,9 @@
     kgd_layer3_fadeout 2
     kgd_layer3_clear 2
 
-    jump_branch1 @52 255
-    jump_branch1 @53 256
-    jump_branch1 @54 257
+    jump_true @52 255
+    jump_true @53 256
+    jump_true @54 257
 
 @52
     kgd_layer3_set 0 Kgd\Ky_007.kgd
@@ -3938,9 +3938,9 @@
     name_clear
     line_set キィィイイイイイン！！！
 
-    jump_branch1 @56 255
-    jump_branch1 @57 256
-    jump_branch1 @58 257
+    jump_true @56 255
+    jump_true @57 256
+    jump_true @58 257
 
 @56
     name_set 桔梗
@@ -4065,7 +4065,7 @@
     line_set 「双厳さまぁあああああああ！！！！！」
     sfx_stop 2
 
-    jump_branch2 @60 251
+    jump_false @60 251
     name_set 双厳
     line_set 「桔梗と約束したんでな・・・」
     line_set 「てめぇらを守ると・・・」
@@ -4074,9 +4074,9 @@
     name_set 十兵衛
     line_set 「そ、双厳・・・」
 
-    jump_branch1 @61 255
-    jump_branch1 @62 256
-    jump_branch1 @63 257
+    jump_true @61 255
+    jump_true @62 256
+    jump_true @63 257
 
 @61
     name_set 桔梗
@@ -4180,9 +4180,9 @@
     name_set 十兵衛
     line_set 「？！！！」
 
-    jump_branch1 @65 255
-    jump_branch1 @66 256
-    jump_branch1 @67 257
+    jump_true @65 255
+    jump_true @66 256
+    jump_true @67 257
 
 @65
     name_set 桔梗
@@ -4245,9 +4245,9 @@
     line_set それがはっきりと見てとれた。
 
     adv_on
-    jump_branch1 @69 255
-    jump_branch1 @70 256
-    jump_branch1 @71 257
+    jump_true @69 255
+    jump_true @70 256
+    jump_true @71 257
 
 @69
     name_set 桔梗
@@ -4435,9 +4435,9 @@
     name_set 双厳
     line_set 「グガガガガガガガガガガ・・・・・・」
 
-    jump_branch1 @73 255
-    jump_branch1 @74 256
-    jump_branch1 @75 257
+    jump_true @73 255
+    jump_true @74 256
+    jump_true @75 257
 
 @73
     name_set 桔梗
@@ -4486,9 +4486,9 @@
     line_set 「グガァアアアアアアア！！！！！」
     line_set 「ムエイィイイイイイイイイイイ」
 
-    jump_branch1 @77 255
-    jump_branch1 @78 256
-    jump_branch1 @79 257
+    jump_true @77 255
+    jump_true @78 256
+    jump_true @79 257
 
 @77
     name_set 桔梗
@@ -4896,9 +4896,9 @@
     kgd_layer1_fx 7
     kgd_layer1_clear 1
 
-    jump_branch1 @81 255
-    jump_branch1 @82 256
-    jump_branch1 @83 257
+    jump_true @81 255
+    jump_true @82 256
+    jump_true @83 257
 
 @81
     kgd_layer3_set 1 Kgd\Jy_004.kgd
@@ -6124,9 +6124,9 @@
     line_set 「双厳さまの心のなかには・・・」
     sfx_stop 2
 
-    jump_branch1 @85 255
-    jump_branch1 @86 256
-    jump_branch1 @87 257
+    jump_true @85 255
+    jump_true @86 256
+    jump_true @87 257
 
 @85
     kgd_layer1_blit -1 255
@@ -6360,9 +6360,9 @@
     kgd_layer1_fx 2
     kgd_layer1_blit -1 255
 
-    jump_branch1 @89 255
-    jump_branch1 @90 256
-    jump_branch1 @91 257
+    jump_true @89 255
+    jump_true @90 256
+    jump_true @91 257
 
 @89
     nvl_on
@@ -7502,9 +7502,9 @@
     sfx_loop2 0
     sfx_stop 0
 
-    jump_branch1 @93 255
-    jump_branch1 @94 256
-    jump_branch1 @95 257
+    jump_true @93 255
+    jump_true @94 256
+    jump_true @95 257
 
 @93
     nvl_on
@@ -7582,9 +7582,9 @@
     line_set 「こんな静かな心で迎える事になるとはね・・・」
     sfx_stop 2
 
-    jump_branch1 @97 255
-    jump_branch1 @98 256
-    jump_branch1 @99 257
+    jump_true @97 255
+    jump_true @98 256
+    jump_true @99 257
 
 @97
     nvl_on
@@ -7616,9 +7616,9 @@
     line_set 「修羅の世界から引き戻されるとはな・・・」
     line_set 「笑えねぇ冗談だ・・・」
 
-    jump_branch1 @101 255
-    jump_branch1 @102 256
-    jump_branch1 @103 257
+    jump_true @101 255
+    jump_true @102 256
+    jump_true @103 257
 
 @101
     line_set 「なぁ・・・桔梗・・・」
@@ -7792,9 +7792,9 @@
     line_set 「そうね・・・」
     sfx_stop 2
 
-    jump_branch1 @105 255
-    jump_branch1 @106 256
-    jump_branch1 @107 257
+    jump_true @105 255
+    jump_true @106 256
+    jump_true @107 257
 
 @105
     name_set 双厳
@@ -8553,9 +8553,9 @@
     name_set 双厳
     line_set 「お前は？？」
 
-    jump_branch1 @109 255
-    jump_branch1 @110 256
-    jump_branch1 @111 257
+    jump_true @109 255
+    jump_true @110 256
+    jump_true @111 257
 
 @109
     name_set 桔梗
@@ -8660,9 +8660,9 @@
     line_set 儀式の十二日間が終わると、島の住人がもどってきたので、数日ほどしてから俺達は島を出る事ができた。
 
     adv_on
-    jump_branch1 @113 255
-    jump_branch1 @114 256
-    jump_branch1 @115 257
+    jump_true @113 255
+    jump_true @114 256
+    jump_true @115 257
 
 @113
     kgd_layer1_set 0 Kgd\En_141.kgd

@@ -34,12 +34,12 @@
     jump_choice @4 ◆屋敷外へ移動
 
 @4
-    jump_branch1 @5 44
+    jump_true @5 44
     kgd_layer2_set 1 Kgd\B_034.kgd
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
     jump_choice @6 ◆山道へ移動
     jump_choice @1 ◆屋敷内へ移動
@@ -59,10 +59,10 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @9 43
-    section_jump_branch1 43
+    jump_true @9 43
+    flag_true 43
 
     nvl_on
     line_set それは黄昏時の赤暗い明度。
@@ -227,7 +227,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
     jump_choice @7 ◆屋敷前への道へ移動
     jump_choice @13 ◆海岸へ移動
@@ -248,8 +248,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @15 44
-    jump_branch2 @15 43
+    jump_true @15 44
+    jump_false @15 43
     nvl_on
     line_set この海岸が、村人が指していたあたりだ・・・。
     nvl_line_clear
@@ -408,7 +408,7 @@
     jump_choice @17 ◆返事をしない
 
 @18
-    section_jump_branch1 44
+    flag_true 44
     line_set 「・・・」
 
     kgd_layer3_set 3 Kgd\Fu_007.kgd
@@ -528,7 +528,7 @@
     jump_auto @15
 
 @17
-    section_jump_branch1 44
+    flag_true 44
 
     name_set 楓玲
     line_set 「・・・」

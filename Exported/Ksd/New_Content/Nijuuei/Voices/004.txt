@@ -24,12 +24,12 @@
     adv_on
 
 @6
-    jump_branch2 @0 21
-    jump_branch2 @1 22
+    jump_false @0 21
+    jump_false @1 22
     jump_auto @2
 
 @0
-    jump_branch2 @3 22
+    jump_false @3 22
     jump_choice @4 ◆海岸を思い出す
     nvl_on
 
@@ -46,7 +46,7 @@
     kgd_layer3_set 0 Kgd\En_013.kgd
     kgd_layer3_param 0 0 0 0 0 800 600
     kgd_layer3_display 0
-    section_jump_branch1 21
+    flag_true 21
     line_set 「海岸の鳥居・・・」
     line_set 「うわさ通りだ・・・」
     line_set 「島のあらゆるところに鳥居がたっている」
@@ -78,7 +78,7 @@
     kgd_layer3_set 0 Kgd\En_014.kgd
     kgd_layer3_param 0 0 0 0 0 800 600
     kgd_layer3_display 0
-    section_jump_branch1 22
+    flag_true 22
     line_set 「大岩・・・」
     line_set 「あれもかなり奇妙なものだった」
     line_set 「やはり、昔に津波かなにかで海底の大岩がここまで打ち上げられたのだろうか」

@@ -54,8 +54,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @3 282
-    section_jump_branch1 282
+    jump_true @3 282
+    flag_true 282
 
     name_set 双厳
     line_set 「ここも向こうの世界とまるで変わらずか・・・」
@@ -1921,8 +1921,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @15 281
-    section_jump_branch1 281
+    jump_true @15 281
+    flag_true 281
 
     name_set 双厳
     line_set 「・・・」

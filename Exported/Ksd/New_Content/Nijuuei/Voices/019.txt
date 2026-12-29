@@ -13,8 +13,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @1 91
-    section_jump_branch1 91
+    jump_true @1 91
+    flag_true 91
 
     nvl_on
     line_set 「・・・なんだぁ？」
@@ -82,7 +82,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @4 91
+    jump_true @4 91
     jump_choice @2 ◆村へ移動
     jump_choice @5 ◆港へ移動
     jump_choice @6 ◆物見やぐらへ移動
@@ -139,7 +139,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
 @14
     jump_choice @12 ◆登る

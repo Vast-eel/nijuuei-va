@@ -13,8 +13,8 @@
     kgd_layer2_fade_unk 1
 
 @0
-    jump_branch1 @1 208
-    section_jump_branch1 208
+    jump_true @1 208
+    flag_true 208
 
     nvl_on
     line_set ‘oŒµ‚Í‚¢‚»‚¢‚ÅŠCŠİ‚É‚à‚Ç‚Á‚½B
@@ -147,7 +147,7 @@
     jump_auto @2
 
 @1
-    section_jump_branch1 209
+    flag_true 209
 
     nvl_on
     line_set ŠCŠİ‚É‚Í’N‚à‚¢‚È‚¢B
@@ -166,7 +166,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 210
+    flag_true 210
 
     nvl_on
     line_set ‚Ü‚¾—d‹C‚Í—§‚¿‚±‚ß‚Ä‚¢‚éB
@@ -184,7 +184,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
     nvl_on
     line_set ‚Ü‚¾—d‹C‚Í—§‚¿‚±‚ß‚Ä‚¢‚éB
@@ -200,8 +200,8 @@
     jump_choice @4 Ÿ`‚ÖˆÚ“®
 
 @8
-    jump_branch1 @10 211
-    section_jump_branch1 211
+    jump_true @10 211
+    flag_true 211
 
     nvl_on
     line_set ‘oŒµ‚Íè‘O‚Ì¬‰®‚ğ”Œ’T‚µ‚Ä‚İ‚éB
@@ -214,8 +214,8 @@
     jump_auto @11
 
 @10
-    jump_branch1 @12 212
-    section_jump_branch1 212
+    jump_true @12 212
+    flag_true 212
 
     nvl_on
     line_set ‘oŒµ‚Í‚³‚ç‚Éˆá‚¤¬‰®‚Ì’†‚ğ’T‚·B
@@ -226,8 +226,8 @@
     jump_auto @11
 
 @12
-    jump_branch1 @13 213
-    section_jump_branch1 213
+    jump_true @13 213
+    flag_true 213
 
     nvl_on
     line_set ‘oŒµ‚Íˆê“xŒ©‚½¬‰®‚ğ‚à‚¤ˆê“x’O”O‚É’²‚×‚éB
@@ -240,7 +240,7 @@
     jump_auto @11
 
 @13
-    section_jump_branch1 214
+    flag_true 214
 
     nvl_on
     line_set ‘oŒµ‚Í‘–‚Á‚Ä‘º‚Ì‚Ü‚í‚è‚ğ’²‚×‚éB
@@ -256,7 +256,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 215
+    flag_true 215
 
     nvl_on
     line_set ‚Ü‚¾“‡‚Í—d‹C‚É•ï‚Ü‚ê‚Ä‚¢‚éB
@@ -273,7 +273,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 216
+    flag_true 216
 
     nvl_on
     line_set “‡‚Í—d‹C‚É•ï‚Ü‚ê‚Ä‚¢‚éB
@@ -302,7 +302,7 @@
     jump_choice @19 ŸX—Ñ‚ÖˆÚ“®
 
 @17
-    section_jump_branch1 217
+    flag_true 217
 
     nvl_on
     line_set ‘oŒµ‚ÍˆâÕ‚Ì‚Ü‚í‚è‚ğ‘–‚Á‚Ä•–—æ‚ğ’T‚·B
@@ -315,7 +315,7 @@
     jump_auto @20
 
 @18
-    section_jump_branch1 218
+    flag_true 218
     kgd_layer1_fx 0
     kgd_layer1_blackout
     kgd_layer2_clear
@@ -342,7 +342,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 219
+    flag_true 219
 
     name_set ‘oŒµ
     line_set uƒ}ƒY‚¢‚ÈEEEv
@@ -367,7 +367,7 @@
     jump_choice @6 ŸX—Ñ‚ÖˆÚ“®
 
 @22
-    section_jump_branch1 220
+    flag_true 220
 
     nvl_on
     line_set ‘oŒµ‚ÍˆâÕ‚Ì‚Ü‚í‚è‚ğ‘–‚Á‚Ä•–—æ‚ğ’T‚·B
@@ -380,7 +380,7 @@
     jump_auto @24
 
 @23
-    section_jump_branch1 221
+    flag_true 221
     kgd_layer1_fx 0
     kgd_layer1_blackout
     kgd_layer2_clear
@@ -407,7 +407,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 222
+    flag_true 222
 
     nvl_on
     line_set ‚±‚±‚É‚à•–—æ‚Í‚¢‚È‚¢B
@@ -437,7 +437,7 @@
     jump_choice @16 ŸR“¹‚ÖˆÚ“®
 
 @26
-    section_jump_branch1 223
+    flag_true 223
 
     nvl_on
     line_set ‘oŒµ‚Í‘åŠâ•t‹ß‚ğ‘–‚è‚Ü‚í‚è•–—æ‚ğ’T‚·B
@@ -458,8 +458,8 @@
     kgd_layer1_fx 6
     kgd_layer1_fadein
     kgd_layer2_clear
-    section_jump_branch2 19
-    section_jump_branch1 224
+    flag_false 19
+    flag_true 224
 
     nvl_on
     line_set ‘oŒµ‚Í‘åŠâ‚Ì’¸ã‚É“o‚éB
@@ -484,22 +484,22 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch2 @28 209
-    jump_branch2 @28 210
-    jump_branch2 @28 214
-    jump_branch2 @28 215
-    jump_branch2 @28 216
-    jump_branch2 @28 217
-    jump_branch2 @28 218
-    jump_branch2 @28 219
-    jump_branch2 @28 220
-    jump_branch2 @28 221
-    jump_branch2 @28 222
-    jump_branch2 @28 223
-    jump_branch2 @28 224
-    jump_branch2 @28 225
+    jump_false @28 209
+    jump_false @28 210
+    jump_false @28 214
+    jump_false @28 215
+    jump_false @28 216
+    jump_false @28 217
+    jump_false @28 218
+    jump_false @28 219
+    jump_false @28 220
+    jump_false @28 221
+    jump_false @28 222
+    jump_false @28 223
+    jump_false @28 224
+    jump_false @28 225
     music_stop
 
     name_set ‘oŒµ
@@ -540,7 +540,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 225
+    flag_true 225
 
     name_set ‘oŒµ
     line_set u•–—æIIv

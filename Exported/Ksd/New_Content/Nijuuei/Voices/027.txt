@@ -13,10 +13,10 @@
     kgd_layer2_fade_unk 1
 
 @0
-    jump_branch1 @1 172
-    jump_branch1 @2 171
-    jump_branch1 @1 169
-    section_jump_branch1 169
+    jump_true @1 172
+    jump_true @2 171
+    jump_true @1 169
+    flag_true 169
 
     nvl_on
     line_set ‘oŒµ‚ª‰®•~‚ğŒã‚É‚µ‚æ‚¤‚Æ‚·‚é‚Æ“ú‚Í‚·‚Á‚©‚è¼‚Ì‚Ù‚¤‚É‚©‚½‚Ş‚«‚Â‚Â‚ ‚Á‚½B
@@ -38,7 +38,7 @@
     jump_auto @1
 
 @2
-    section_jump_branch1 172
+    flag_true 172
 
     kgd_layer3_set 0 Kgd\Ky_007.kgd
     kgd_layer3_param 0 108 0 0 0 584 600
@@ -536,9 +536,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @6 170
-    jump_branch2 @6 280
-    section_jump_branch1 170
+    jump_true @6 170
+    jump_false @6 280
+    flag_true 170
 
     nvl_on
     line_set ‘oŒµ‚ÍˆâÕ‚É‚Â‚¢‚½B
@@ -656,9 +656,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @11 170
-    jump_branch1 @11 171
-    section_jump_branch1 171
+    jump_false @11 170
+    jump_true @11 171
+    flag_true 171
 
     nvl_on
     line_set ‘oŒµ‚Í‚à‚¤ˆê‚Â‚ÌˆâÕB
@@ -719,7 +719,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @14 172
+    jump_false @14 172
     nvl_on
     line_set ‰B‚µ•”‰®‚Å‚Í\•º‰q‚ª‘•¨‚ÌR‚ÆŠi“¬‚µ‚Ä‚¢‚éB
 
@@ -1107,7 +1107,7 @@
     jump_choice @16 ŸŠO‚Öo‚é
 
 @22
-    jump_branch1 @17 286
+    jump_true @17 286
     kgd_layer1_set 1 Kgd\Be_009.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
@@ -1128,18 +1128,18 @@
     jump_choice @20 Ÿ~‚è‚é
 
 @19
-    jump_branch1 @21 286
-    section_jump_branch1 286
+    jump_true @21 286
+    flag_true 286
 
     jump_auto @22
 
 @21
-    section_jump_branch2 286
+    flag_false 286
 
     jump_auto @22
 
 @20
-    section_jump_branch2 286
+    flag_false 286
 
     kgd_layer1_set 1 Kgd\W_004.kgd
     kgd_layer1_fadein
@@ -1315,9 +1315,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @39 280
-    jump_branch2 @39 169
-    section_jump_branch1 280
+    jump_true @39 280
+    jump_false @39 169
+    flag_true 280
 
     kgd_layer3_set 0 Kgd\Mi_015.kgd
     kgd_layer3_param 0 152 0 0 0 496 600

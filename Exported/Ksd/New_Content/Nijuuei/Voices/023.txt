@@ -14,13 +14,13 @@
     kgd_layer2_set 0 Kgd\B_001.kgd
     kgd_layer1_display
     kgd_layer1_fx 1
-    section_jump_branch1 286
+    flag_true 286
     music_play 4
 
     jump_auto @0
 
 @6
-    jump_branch1 @1 286
+    jump_true @1 286
     kgd_layer1_set 1 Kgd\Be_008.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
@@ -37,8 +37,8 @@
     kgd_layer2_clear
 
 @0
-    jump_branch1 @2 124
-    section_jump_branch1 124
+    jump_true @2 124
+    flag_true 124
 
     nvl_on
     line_set 双厳は一人、大岩の上から淡島といわれる、蜃気楼をながめている。
@@ -81,18 +81,18 @@
     jump_choice @4 ◆降りる
 
 @3
-    jump_branch1 @5 286
-    section_jump_branch1 286
+    jump_true @5 286
+    flag_true 286
 
     jump_auto @6
 
 @5
-    section_jump_branch2 286
+    flag_false 286
 
     jump_auto @6
 
 @4
-    section_jump_branch2 286
+    flag_false 286
 
     kgd_layer1_set 1 Kgd\W_003.kgd
     kgd_layer1_fadein
@@ -108,9 +108,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @8 125
-    jump_branch2 @8 124
-    section_jump_branch1 125
+    jump_true @8 125
+    jump_false @8 124
+    flag_true 125
 
     nvl_on
     line_set 双厳は昨夜見つけた遺跡へと足を運んだ。
@@ -135,16 +135,16 @@
     jump_choice @10 ◆森林へ移動
 
 @9
-    jump_branch2 @11 126
+    jump_false @11 126
     kgd_layer1_set 1 Kgd\Be_017.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
     kgd_layer2_clear
 
 @11
-    jump_branch1 @12 126
-    jump_branch2 @12 125
-    section_jump_branch1 126
+    jump_true @12 126
+    jump_false @12 125
+    flag_true 126
 
     nvl_on
     line_set 遺跡の周りを散策する双厳。
@@ -241,9 +241,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @14 127
-    jump_branch2 @14 126
-    section_jump_branch1 127
+    jump_true @14 127
+    jump_false @14 126
+    flag_true 127
 
     kgd_layer3_set 0 Kgd\Jy_004.kgd
     kgd_layer3_param 0 100 0 0 0 600 600
@@ -444,11 +444,11 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @17 140
-    jump_branch1 @18 139
-    jump_branch1 @17 128
-    jump_branch2 @17 127
-    section_jump_branch1 128
+    jump_true @17 140
+    jump_true @18 139
+    jump_true @17 128
+    jump_false @17 127
+    flag_true 128
 
     nvl_on
     line_set 「ん？」
@@ -826,18 +826,18 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @24 139
-    jump_branch1 @25 138
-    jump_branch1 @24 136
-    jump_branch1 @26 135
-    jump_branch1 @24 134
-    jump_branch1 @27 133
-    jump_branch1 @24 129
-    jump_branch2 @24 128
+    jump_true @24 139
+    jump_true @25 138
+    jump_true @24 136
+    jump_true @26 135
+    jump_true @24 134
+    jump_true @27 133
+    jump_true @24 129
+    jump_false @24 128
     kgd_layer3_set 0 Kgd\Fu_011.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
     kgd_layer3_display 0
-    section_jump_branch1 129
+    flag_true 129
 
     name_set 楓玲
     sfx_set 2 Vox\4803.wav
@@ -1103,7 +1103,7 @@
     jump_auto @24
 
 @27
-    section_jump_branch1 134
+    flag_true 134
 
     kgd_layer3_set 0 Kgd\Fu_011.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
@@ -1217,7 +1217,7 @@
     jump_auto @24
 
 @26
-    section_jump_branch1 136
+    flag_true 136
 
     nvl_on
     line_set 「桔梗か・・・」
@@ -1310,7 +1310,7 @@
     jump_auto @24
 
 @25
-    section_jump_branch1 139
+    flag_true 139
 
     name_set 双厳
     line_set 「？」
@@ -1334,9 +1334,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @33 130
-    jump_branch2 @33 278
-    section_jump_branch1 130
+    jump_true @33 130
+    jump_false @33 278
+    flag_true 130
 
     nvl_on
     line_set 双厳は先ほど行ったものとは違う、もう一つの遺跡にやってきた。
@@ -1375,9 +1375,9 @@
     kgd_layer1_fadein
     kgd_layer2_clear
 
-    jump_branch1 @36 131
-    jump_branch2 @36 130
-    section_jump_branch1 131
+    jump_true @36 131
+    jump_false @36 130
+    flag_true 131
 
     name_set 双厳
     line_set 「へっ、やっぱそうかよ・・・」
@@ -1418,9 +1418,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @38 132
-    jump_branch2 @38 131
-    section_jump_branch1 132
+    jump_true @38 132
+    jump_false @38 131
+    flag_true 132
 
     kgd_layer3_set 0 Kgd\Ky_007.kgd
     kgd_layer3_param 0 108 0 0 0 584 600
@@ -1495,13 +1495,13 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @41 142
-    jump_branch1 @42 141
-    jump_branch1 @41 133
-    jump_branch1 @43 273
-    jump_branch1 @41 278
-    jump_branch2 @41 129
-    section_jump_branch1 278
+    jump_true @41 142
+    jump_true @42 141
+    jump_true @41 133
+    jump_true @43 273
+    jump_true @41 278
+    jump_false @41 129
+    flag_true 278
 
     nvl_on
     line_set 海岸で海を見つめる少女がいる。
@@ -1693,7 +1693,7 @@
     kgd_layer3_set 0 Kgd\Sa_005.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
     kgd_layer3_display 0
-    section_jump_branch1 133
+    flag_true 133
 
     nvl_on
     line_set 海岸には紗枝が立っている。
@@ -1870,7 +1870,7 @@
     kgd_layer3_set 0 Kgd\Sa_009.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
     kgd_layer3_display 0
-    section_jump_branch1 142
+    flag_true 142
 
     nvl_on
     line_set 海岸から海を望む紗枝の姿を見つける。
@@ -1983,9 +1983,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @47 137
-    jump_branch2 @47 136
-    section_jump_branch1 137
+    jump_true @47 137
+    jump_false @47 136
+    flag_true 137
 
     kgd_layer3_set 0 Kgd\Is_001.kgd
     kgd_layer3_param 0 20 0 0 0 664 600
@@ -2336,9 +2336,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @52 138
-    jump_branch2 @52 137
-    section_jump_branch1 138
+    jump_true @52 138
+    jump_false @52 137
+    flag_true 138
 
     kgd_layer3_set 0 Kgd\Ro_004.kgd
     kgd_layer3_param 0 116 0 0 0 568 600
@@ -2432,7 +2432,7 @@
     jump_choice @23 ◆屋敷外へ移動
 
 @18
-    section_jump_branch1 140
+    flag_true 140
 
     name_set 双厳
     line_set 「？」
@@ -3197,9 +3197,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @55 141
-    jump_branch2 @55 140
-    section_jump_branch1 141
+    jump_true @55 141
+    jump_false @55 140
+    flag_true 141
 
     kgd_layer3_set 0 Kgd\Ro_004.kgd
     kgd_layer3_param 0 116 0 0 0 568 600
@@ -3254,7 +3254,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @56 142
+    jump_false @56 142
     nvl_on
     line_set 「・・・」
     line_set 「やはり思った通りか」
@@ -3330,9 +3330,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @60 273
-    jump_branch2 @60 132
-    section_jump_branch1 273
+    jump_true @60 273
+    jump_false @60 132
+    flag_true 273
 
     nvl_on
     line_set 双厳は物見やぐらに立って海を見る。
@@ -3357,9 +3357,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @7 135
-    jump_branch2 @7 134
-    section_jump_branch1 135
+    jump_true @7 135
+    jump_false @7 134
+    flag_true 135
 
     nvl_on
     line_set 「お、十兵衛に命・・・」

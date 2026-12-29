@@ -10,7 +10,7 @@
     wait 2000
     sfx_stop 0
 
-    jump_branch1 @0 288
+    jump_true @0 288
     kgd_layer1_set 0 Kgd\W_007.kgd
     kgd_layer2_set 0 Kgd\B_037.kgd
     kgd_layer1_display
@@ -3381,7 +3381,7 @@
     line_set 「どうした？仲間が来るまで持ちこたえるんじゃないのか？」
 
     kgd_layer2_set 0 Kgd\B_023.kgd
-    jump_branch1 @5 251
+    jump_true @5 251
     name_set 楓玲
     sfx_set 2 Vox\2988.wav
     sfx_play 2
@@ -4156,7 +4156,7 @@
     line_set 「あーわかったわよ」
     sfx_stop 2
 
-    jump_branch1 @7 251
+    jump_true @7 251
     name_set 桔梗
     sfx_set 2 Vox\3196.wav
     sfx_play 2
@@ -4229,7 +4229,7 @@
     kgd_layer1_fx 0
     kgd_layer1_clear 0
 
-    jump_branch1 @9 251
+    jump_true @9 251
     name_set 桔梗
     sfx_set 2 Vox\3193.wav
     sfx_play 2

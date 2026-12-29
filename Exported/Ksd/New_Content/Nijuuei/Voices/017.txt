@@ -438,10 +438,10 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @3 83
-    jump_branch1 @4 82
-    jump_branch1 @3 79
-    section_jump_branch1 79
+    jump_true @3 83
+    jump_true @4 82
+    jump_true @3 79
+    flag_true 79
 
     nvl_on
     line_set 志乃が側の障子を開き、一人景色を眺めている。
@@ -545,7 +545,7 @@
     jump_auto @3
 
 @4
-    section_jump_branch1 83
+    flag_true 83
 
     nvl_on
     line_set 「ちょうどいい・・・」
@@ -751,9 +751,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @5 173
-    jump_branch2 @5 79
-    section_jump_branch1 173
+    jump_true @5 173
+    jump_false @5 79
+    flag_true 173
 
     name_set 楓玲
     sfx_set 2 Vox\5513.wav
@@ -949,11 +949,11 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @12 81
-    jump_branch2 @12 271
-    section_jump_branch1 81
+    jump_true @12 81
+    jump_false @12 271
+    flag_true 81
 
     name_set 声
     sfx_set 2 Vox\5467.wav
@@ -1249,9 +1249,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @20 82
-    jump_branch2 @20 272
-    section_jump_branch1 82
+    jump_true @20 82
+    jump_false @20 272
+    flag_true 82
 
     nvl_on
     line_set 屋敷へと戻る道を双厳が歩いていると、先に見た顔を確認する。
@@ -1404,9 +1404,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @22 84
-    jump_branch2 @22 83
-    section_jump_branch1 84
+    jump_true @22 84
+    jump_false @22 83
+    flag_true 84
     music_play 5
 
     nvl_on
@@ -1818,11 +1818,11 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch1 @28 276
-    jump_branch2 @28 173
-    section_jump_branch1 276
+    jump_true @28 276
+    jump_false @28 173
+    flag_true 276
 
     nvl_on
     line_set 其処には今朝見た顔があった。
@@ -2205,19 +2205,19 @@
     jump_choice @17 ◆村への道へ移動
 
 @21
-    jump_branch1 @30 84
+    jump_true @30 84
     kgd_layer2_set 1 Kgd\B_001.kgd
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @31 80
-    jump_branch1 @32 276
+    jump_true @31 80
+    jump_true @32 276
     jump_auto @31
 
 @32
-    section_jump_branch1 80
+    flag_true 80
 
     nvl_on
     line_set 大岩の頂上に誰かいる。
@@ -3204,9 +3204,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @39 272
-    jump_branch2 @39 81
-    section_jump_branch1 272
+    jump_true @39 272
+    jump_false @39 81
+    flag_true 272
 
     kgd_layer3_set 0 Kgd\Ma_002.kgd
     kgd_layer3_param 0 252 0 0 0 296 600
@@ -3242,9 +3242,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @41 271
-    jump_branch2 @41 80
-    section_jump_branch1 271
+    jump_true @41 271
+    jump_false @41 80
+    flag_true 271
 
     kgd_layer3_set 0 Kgd\Ma_002.kgd
     kgd_layer3_param 0 252 0 0 0 296 600

@@ -1,7 +1,7 @@
     wait 2000
 
     kgd_layer1_set 0 Kgd\W_006.kgd
-    jump_branch2 @0 251
+    jump_false @0 251
     nvl_on
     line_set 「・・・」
     line_set 「・・・・・・」
@@ -824,8 +824,8 @@
     kgd_layer2_fade_unk 1
 
 @2
-    jump_branch1 @3 253
-    section_jump_branch1 253
+    jump_true @3 253
+    flag_true 253
 
     nvl_on
     line_set 「・・・」
@@ -920,7 +920,7 @@
     jump_choice @5 ◆骨のない淡島として生まれるからだ。
 
 @5
-    section_jump_branch1 252
+    flag_true 252
 
 @4
     nvl_on
@@ -931,7 +931,7 @@
     jump_choice @7 ◆この島で死んだ人間の墓だ。
 
 @7
-    section_jump_branch1 252
+    flag_true 252
 
 @6
     nvl_on
@@ -961,7 +961,7 @@
     jump_choice @9 ◆龍の化身としての飛竜子。
 
 @9
-    section_jump_branch1 252
+    flag_true 252
 
 @8
     nvl_on
@@ -1001,7 +1001,7 @@
     jump_choice @11 ◆水蛭子神を復活させるための儀式であった。
 
 @11
-    section_jump_branch1 252
+    flag_true 252
 
 @10
     nvl_on
@@ -1022,7 +1022,7 @@
     jump_choice @13 ◆用心棒がすべて殺される。
 
 @13
-    section_jump_branch1 252
+    flag_true 252
 
 @12
     nvl_on
@@ -1040,7 +1040,7 @@
     jump_choice @15 ◆”印し”であった。
 
 @15
-    section_jump_branch1 252
+    flag_true 252
 
 @14
     nvl_on
@@ -1090,7 +1090,7 @@
     jump_choice @17 ◆１５０１
 
 @16
-    section_jump_branch1 252
+    flag_true 252
 
 @17
     nvl_on
@@ -1122,7 +1122,7 @@
     jump_choice @19 ◆”２０周期””火気の用”
 
 @19
-    section_jump_branch1 252
+    flag_true 252
 
 @18
     nvl_on
@@ -1154,9 +1154,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @21 254
-    jump_branch2 @21 253
-    section_jump_branch1 254
+    jump_true @21 254
+    jump_false @21 253
+    flag_true 254
 
     kgd_layer3_set 0 Kgd\Fu_004.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
@@ -1207,7 +1207,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @25 254
+    jump_false @25 254
     nvl_on
     line_set 双厳は一人夜の大岩にたたずむ・・・。
 
@@ -4715,7 +4715,7 @@
     line_set 「・・・・・・・・・・・・・」
 
     adv_on
-    jump_branch1 @36 251
+    jump_true @36 251
     kgd_layer1_fx 0
     kgd_layer1_clear 0
     kgd_layer2_fade_unk 0
@@ -4727,7 +4727,7 @@
     jump_choice @39 ◆山道へ移動
 
 @38
-    jump_branch1 @40 286
+    jump_true @40 286
     kgd_layer1_set 1 Kgd\Be_004.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
@@ -4748,18 +4748,18 @@
     jump_choice @43 ◆降りる
 
 @42
-    jump_branch1 @44 286
-    section_jump_branch1 286
+    jump_true @44 286
+    flag_true 286
 
     jump_auto @38
 
 @44
-    section_jump_branch2 286
+    flag_false 286
 
     jump_auto @38
 
 @43
-    section_jump_branch2 286
+    flag_false 286
 
     kgd_layer1_set 1 Kgd\W_006.kgd
     kgd_layer1_fadein
@@ -5834,7 +5834,7 @@
     line_set そう言うと双厳は命を抱きしめた。
 
     adv_on
-    section_jump_branch1 288
+    flag_true 288
     affection_ecchi 5
     nvl_line_clear
     gallery_unlock 113

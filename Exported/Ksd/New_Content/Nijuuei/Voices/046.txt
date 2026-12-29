@@ -554,7 +554,7 @@
     line_set 「可能性を見ヨ・・・」
 
     adv_on
-    jump_branch1 @0 252
+    jump_true @0 252
     music_play 4
 
     name_set 声

@@ -13,8 +13,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @1 73
-    section_jump_branch1 73
+    jump_true @1 73
+    flag_true 73
 
     name_set 双厳
     line_set 「・・・」
@@ -185,9 +185,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @4 74
-    jump_branch2 @4 73
-    section_jump_branch1 74
+    jump_true @4 74
+    jump_false @4 73
+    flag_true 74
 
     kgd_layer3_set 0 Kgd\Fu_001.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
@@ -333,9 +333,9 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @9 74
+    jump_true @9 74
 
 @13
     jump_choice @10 ◆登る
@@ -371,7 +371,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
 @0
     jump_choice @11 ◆山道へ移動
@@ -408,7 +408,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
     jump_choice @15 ◆屋敷前への道へ移動
     jump_choice @17 ◆海岸へ移動

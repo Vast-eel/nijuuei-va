@@ -7,8 +7,8 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
-    section_jump_branch1 226
+    flag_false 19
+    flag_true 226
 
     nvl_on
     line_set 楓玲はいない・・・。
@@ -26,7 +26,7 @@
     kgd_layer1_fx 6
     kgd_layer1_fadein
     kgd_layer2_clear
-    section_jump_branch1 227
+    flag_true 227
 
     nvl_on
     line_set 双厳は大岩の上に登る。
@@ -55,7 +55,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 228
+    flag_true 228
 
     nvl_on
     line_set 山道を駆けながら双厳は楓玲の名前を呼び続ける。
@@ -74,7 +74,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 229
+    flag_true 229
 
     nvl_on
     line_set 双厳はひたすら走る。
@@ -94,8 +94,8 @@
     kgd_layer2_fade_unk 1
 
 @0
-    section_jump_branch1 19
-    section_jump_branch1 230
+    flag_true 19
+    flag_true 230
 
     nvl_on
     line_set 楓玲はいない。
@@ -109,7 +109,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 231
+    flag_true 231
 
     name_set 双厳
     line_set 「楓玲！！」
@@ -127,7 +127,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 232
+    flag_true 232
 
     name_set 双厳
     line_set 「・・・」
@@ -146,7 +146,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 233
+    flag_true 233
 
     name_set 双厳
     line_set 「楓玲いないのか？」
@@ -157,7 +157,7 @@
     jump_choice @6 ◆森林へ移動
 
 @13
-    section_jump_branch1 234
+    flag_true 234
     kgd_layer1_fx 0
     kgd_layer1_blackout
     kgd_layer2_clear
@@ -185,7 +185,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 235
+    flag_true 235
 
     name_set 双厳
     line_set 「楓玲いないのか？」
@@ -199,7 +199,7 @@
     kgd_layer1_fx 0
     kgd_layer1_blackout
     kgd_layer2_clear
-    section_jump_branch1 236
+    flag_true 236
 
     nvl_on
     line_set 遺跡の内部は完全な暗闇の中にあった。
@@ -224,8 +224,8 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
-    section_jump_branch1 237
+    flag_false 19
+    flag_true 237
 
     name_set 双厳
     line_set 「楓玲！！」
@@ -243,7 +243,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 238
+    flag_true 238
 
     nvl_on
     line_set ここにも楓玲はいない。
@@ -258,25 +258,25 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @19 226
-    jump_branch2 @19 227
-    jump_branch2 @19 228
-    jump_branch2 @19 229
-    jump_branch2 @19 230
-    jump_branch2 @19 231
-    jump_branch2 @19 232
-    jump_branch2 @19 233
-    jump_branch2 @19 234
-    jump_branch2 @19 235
-    jump_branch2 @19 236
-    jump_branch2 @19 237
-    jump_branch2 @19 238
-    jump_branch2 @19 239
-    jump_branch2 @19 240
+    jump_false @19 226
+    jump_false @19 227
+    jump_false @19 228
+    jump_false @19 229
+    jump_false @19 230
+    jump_false @19 231
+    jump_false @19 232
+    jump_false @19 233
+    jump_false @19 234
+    jump_false @19 235
+    jump_false @19 236
+    jump_false @19 237
+    jump_false @19 238
+    jump_false @19 239
+    jump_false @19 240
     jump_auto @20
 
 @19
-    section_jump_branch1 239
+    flag_true 239
 
     nvl_on
     line_set 双厳は海岸線を走っていく。
@@ -307,7 +307,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 240
+    flag_true 240
 
     nvl_on
     line_set 双厳は物見やぐらまで来た。

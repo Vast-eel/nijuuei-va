@@ -25,10 +25,10 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @1 63
+    jump_true @1 63
 
 @0
-    section_jump_branch1 63
+    flag_true 63
 
     name_set 双厳
     line_set 「・・・・」
@@ -479,12 +479,12 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @6 64
-    jump_branch2 @6 63
+    jump_true @6 64
+    jump_false @6 63
     kgd_layer3_set 0 Kgd\Ka_001.kgd
     kgd_layer3_param 0 216 0 0 0 368 600
     kgd_layer3_display 0
-    section_jump_branch1 64
+    flag_true 64
 
     nvl_on
     line_set 「幽香・・・」
@@ -519,13 +519,13 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch1 @11 71
-    jump_branch1 @12 70
-    jump_branch1 @11 65
-    jump_branch2 @11 64
-    section_jump_branch1 65
+    jump_true @11 71
+    jump_true @12 70
+    jump_true @11 65
+    jump_false @11 64
+    flag_true 65
 
     kgd_layer3_set 0 Kgd\Ho_001.kgd
     kgd_layer3_param 0 164 0 0 0 472 600
@@ -594,7 +594,7 @@
     jump_auto @11
 
 @12
-    section_jump_branch1 71
+    flag_true 71
 
     kgd_layer3_set 0 Kgd\Fu_001.kgd
     kgd_layer3_param 0 128 0 0 0 544 600
@@ -753,11 +753,11 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @15 66
-    jump_branch2 @15 269
-    section_jump_branch1 66
+    jump_true @15 66
+    jump_false @15 269
+    flag_true 66
 
     nvl_on
     line_set 大岩には昨日の浮浪者がいる。
@@ -930,9 +930,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @17 67
-    jump_branch2 @17 270
-    section_jump_branch1 67
+    jump_true @17 67
+    jump_false @17 270
+    flag_true 67
 
     kgd_layer3_set 0 Kgd\Ay_001.kgd
     kgd_layer3_param 0 192 0 0 0 416 600
@@ -1011,9 +1011,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @19 68
-    jump_branch2 @19 67
-    section_jump_branch1 68
+    jump_true @19 68
+    jump_false @19 67
+    flag_true 68
 
     kgd_layer2_set 1 Kgd\B_085.kgd
     kgd_layer2_crossfade 0
@@ -1148,9 +1148,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @21 69
-    jump_branch2 @21 68
-    section_jump_branch1 69
+    jump_true @21 69
+    jump_false @21 68
+    flag_true 69
 
     nvl_on
     line_set 海岸では幽香が海を見つめている。
@@ -1206,12 +1206,12 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @24 72
-    jump_branch1 @25 70
-    jump_branch2 @25 69
-    section_jump_branch1 70
+    jump_true @24 72
+    jump_true @25 70
+    jump_false @25 69
+    flag_true 70
 
     kgd_layer2_set 1 Kgd\B_086.kgd
     kgd_layer2_crossfade 0
@@ -1298,9 +1298,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @26 72
-    jump_branch2 @26 71
-    section_jump_branch1 72
+    jump_true @26 72
+    jump_false @26 71
+    flag_true 72
 
     kgd_layer3_set 0 Kgd\Ho_002.kgd
     kgd_layer3_param 0 164 0 0 0 472 600
@@ -1575,9 +1575,9 @@
     kgd_layer2_clear
     kgd_layer1_fadein
 
-    jump_branch1 @28 270
-    jump_branch2 @28 66
-    section_jump_branch1 270
+    jump_true @28 270
+    jump_false @28 66
+    flag_true 270
 
     kgd_layer3_set 0 Kgd\Ma_002.kgd
     kgd_layer3_param 0 252 0 0 0 296 600
@@ -1615,9 +1615,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @30 269
-    jump_branch2 @30 65
-    section_jump_branch1 269
+    jump_true @30 269
+    jump_false @30 65
+    flag_true 269
 
     kgd_layer3_set 0 Kgd\Ma_002.kgd
     kgd_layer3_param 0 252 0 0 0 296 600

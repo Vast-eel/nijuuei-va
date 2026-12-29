@@ -12,12 +12,12 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @1 102
+    jump_true @1 102
     kgd_layer2_set 1 Kgd\B_087.kgd
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 102
+    flag_true 102
 
     nvl_on
     line_set 「なんだぁ、あの人だかり？」
@@ -85,7 +85,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @6 102
+    jump_true @6 102
     jump_choice @5 ◆森林へ移動
 
 @15
@@ -99,7 +99,7 @@
     jump_choice @8 ◆山道へ移動
 
 @7
-    jump_branch1 @9 286
+    jump_true @9 286
     kgd_layer1_set 1 Kgd\Be_009.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
@@ -120,18 +120,18 @@
     jump_choice @12 ◆降りる
 
 @11
-    jump_branch1 @13 286
-    section_jump_branch1 286
+    jump_true @13 286
+    flag_true 286
 
     jump_auto @7
 
 @13
-    section_jump_branch2 286
+    flag_false 286
 
     jump_auto @7
 
 @12
-    section_jump_branch2 286
+    flag_false 286
 
     kgd_layer1_set 1 Kgd\W_002.kgd
     kgd_layer1_fadein

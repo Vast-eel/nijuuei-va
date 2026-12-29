@@ -31,8 +31,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @1 182
-    section_jump_branch1 182
+    jump_true @1 182
+    flag_true 182
 
     kgd_layer3_set 0 Kgd\Ky_001.kgd
     kgd_layer3_param 0 108 0 0 0 584 600
@@ -203,10 +203,10 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @5 185
-    jump_branch1 @6 184
-    jump_branch2 @6 183
-    section_jump_branch1 184
+    jump_true @5 185
+    jump_true @6 184
+    jump_false @6 183
+    flag_true 184
 
     nvl_on
     line_set –½‚Í˜L‰º‚Ì’[‚Å‚¤‚¸‚­‚Ü‚Á‚Ä‚¢‚éB
@@ -703,9 +703,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @17 183
-    jump_branch2 @17 182
-    section_jump_branch1 183
+    jump_true @17 183
+    jump_false @17 182
+    flag_true 183
 
     nvl_on
     line_set •¨Œ©‚â‚®‚ç‚Ì‹ß‚­‚É‚Í–kğ‚ÆÊ‚Ì•æ‚ª‚½‚Ä‚ç‚ê‚Ä‚¢‚éB
@@ -958,9 +958,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @19 185
-    jump_branch2 @19 184
-    section_jump_branch1 185
+    jump_true @19 185
+    jump_false @19 184
+    flag_true 185
 
     nvl_on
     line_set ‰®•~‚É–ß‚é‚ÆA‚»‚±‚É•–—æ‚Ìp‚ğŒ©‚Â‚¯‚éB
@@ -1011,7 +1011,7 @@
     jump_choice @22 Ÿ‘º‚Ö‚Ì“¹‚ÖˆÚ“®
 
 @27
-    jump_branch1 @23 286
+    jump_true @23 286
     kgd_layer1_set 1 Kgd\Be_009.kgd
     kgd_layer1_fx 6
     kgd_layer1_fadein
@@ -1032,18 +1032,18 @@
     jump_choice @0 Ÿ~‚è‚é
 
 @25
-    jump_branch1 @26 286
-    section_jump_branch1 286
+    jump_true @26 286
+    flag_true 286
 
     jump_auto @27
 
 @26
-    section_jump_branch2 286
+    flag_false 286
 
     jump_auto @27
 
 @0
-    section_jump_branch2 286
+    flag_false 286
 
     kgd_layer1_set 1 Kgd\W_005.kgd
     kgd_layer1_fadein

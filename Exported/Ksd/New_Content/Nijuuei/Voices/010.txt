@@ -280,7 +280,7 @@
     jump_auto @5
 
 @3
-    section_jump_branch1 61
+    flag_true 61
     music_play 4
 
     nvl_on

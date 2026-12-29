@@ -1934,7 +1934,7 @@
     sfx_play 2
     line_set 彩　　　「彩はもう自分の形を保っている事すらでき　　　　そうもありません」
     sfx_stop 2
-    section_jump_branch2 32
+    flag_false 32
     nvl_line_clear
 
     sfx_set 2 Vox\4370.wav

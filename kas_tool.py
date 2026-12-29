@@ -31,7 +31,7 @@ def image_export(in_name, out_name):
         if depth == 8:
             for i in range(frame_count):
                 data = file.read(img_size)
-                im = Image.frombytes('L', (width, height), data)
+                im = Image.frombytes('P', (width, height), data)
                 im.putpalette(pal)
                 outp = Path(out_name, in_name.stem + "_" + str(i) + ".png")
                 im.save(outp)

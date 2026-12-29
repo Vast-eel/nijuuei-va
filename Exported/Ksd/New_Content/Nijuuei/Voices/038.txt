@@ -1,10 +1,10 @@
     route_confirm 0 10
 
-    jump_branch1 @0 251
+    jump_true @0 251
     jump_route @1 4 0 3
     jump_route @1 5 0 3
     jump_route @1 1 0 3
-    section_jump_branch1 263
+    flag_true 263
 
     jump_auto @2
 
@@ -12,26 +12,26 @@
     jump_route_038 @3 4
     jump_route_038 @4 5
     jump_route_038 @2 1
-    section_jump_branch1 263
+    flag_true 263
 
     jump_auto @2
 
 @0
     jump_route @5 5 0 3
     jump_route @5 1 0 3
-    section_jump_branch1 263
+    flag_true 263
 
     jump_auto @6
 
 @5
     jump_route_038 @7 5
     jump_route_038 @6 1
-    section_jump_branch1 263
+    flag_true 263
 
     jump_auto @6
 
 @3
-    section_jump_branch1 255
+    flag_true 255
 
     kgd_layer3_set 0 Kgd\Ky_007.kgd
     kgd_layer3_param 0 216 0 0 0 584 600
@@ -241,7 +241,7 @@
     jump_auto @8
 
 @4
-    section_jump_branch1 256
+    flag_true 256
 
     kgd_layer3_set 0 Kgd\Ky_007.kgd
     kgd_layer3_param 0 216 0 0 0 584 600
@@ -453,7 +453,7 @@
     jump_auto @8
 
 @7
-    section_jump_branch1 256
+    flag_true 256
 
     kgd_layer3_set 0 Kgd\Mi_017.kgd
     kgd_layer3_param 0 304 0 0 0 496 600
@@ -627,7 +627,7 @@
     jump_auto @8
 
 @2
-    section_jump_branch1 257
+    flag_true 257
 
     kgd_layer3_set 0 Kgd\Ky_007.kgd
     kgd_layer3_param 0 216 0 0 0 584 600
@@ -894,7 +894,7 @@
     jump_auto @8
 
 @6
-    section_jump_branch1 257
+    flag_true 257
 
     kgd_layer3_set 0 Kgd\Mi_017.kgd
     kgd_layer3_param 0 304 0 0 0 496 600
@@ -1210,9 +1210,9 @@
     name_set 十兵衛
     line_set 「・・・・」
 
-    jump_branch1 @9 255
-    jump_branch1 @10 256
-    jump_branch1 @11 257
+    jump_true @9 255
+    jump_true @10 256
+    jump_true @11 257
 
 @9
     name_set 桔梗
@@ -1383,9 +1383,9 @@
     name_set 十兵衛
     line_set 「これが黄泉とはな・・・人づてに聞く話とはえらい違いだぜ」
 
-    jump_branch1 @13 255
-    jump_branch1 @14 256
-    jump_branch1 @15 257
+    jump_true @13 255
+    jump_true @14 256
+    jump_true @15 257
 
 @13
     name_set 桔梗
@@ -1431,9 +1431,9 @@
     line_set が、しかし空は普段とは明らかに違う異色を見せている。
 
     adv_on
-    jump_branch1 @17 255
-    jump_branch1 @18 256
-    jump_branch1 @19 257
+    jump_true @17 255
+    jump_true @18 256
+    jump_true @19 257
 
 @17
     name_set 桔梗
@@ -1487,9 +1487,9 @@
     name_set 双厳
     line_set 「戻ってきたわけではなさそうだな・・・」
 
-    jump_branch1 @21 255
-    jump_branch1 @22 256
-    jump_branch1 @23 257
+    jump_true @21 255
+    jump_true @22 256
+    jump_true @23 257
 
 @21
     name_set 桔梗
@@ -1536,9 +1536,9 @@
     line_set 「・・・」
     line_set 「どうした？」
 
-    jump_branch1 @25 255
-    jump_branch1 @26 256
-    jump_branch1 @27 257
+    jump_true @25 255
+    jump_true @26 256
+    jump_true @27 257
 
 @25
     name_set 桔梗
@@ -1653,9 +1653,9 @@
     line_set その笑い声は、どこからともなく突然聞こえだした。
 
     adv_on
-    jump_branch1 @29 255
-    jump_branch1 @30 256
-    jump_branch1 @31 257
+    jump_true @29 255
+    jump_true @30 256
+    jump_true @31 257
 
 @29
     name_set 桔梗
@@ -1734,9 +1734,9 @@
     name_set 十兵衛
     line_set 「ああ、そうさせてもら・・・！？」
 
-    jump_branch1 @33 255
-    jump_branch1 @34 256
-    jump_branch1 @35 257
+    jump_true @33 255
+    jump_true @34 256
+    jump_true @35 257
 
 @33
     name_set 桔梗
@@ -1810,9 +1810,9 @@
     line_set 「こんな人数相手にまともにするわけないじゃない」
     sfx_stop 2
 
-    jump_branch1 @37 255
-    jump_branch1 @38 256
-    jump_branch1 @39 257
+    jump_true @37 255
+    jump_true @38 256
+    jump_true @39 257
 
 @37
     name_set 桔梗
@@ -1938,9 +1938,9 @@
     name_set 十兵衛
     line_set 「お、お前・・・一体・・・？」
 
-    jump_branch1 @41 255
-    jump_branch1 @42 256
-    jump_branch1 @43 257
+    jump_true @41 255
+    jump_true @42 256
+    jump_true @43 257
 
 @41
     name_set 桔梗
@@ -2053,9 +2053,9 @@
     line_set 「痛い・・・痛いよぉ・・・」
     sfx_stop 2
 
-    jump_branch1 @45 255
-    jump_branch1 @46 256
-    jump_branch1 @47 257
+    jump_true @45 255
+    jump_true @46 256
+    jump_true @47 257
 
 @45
     name_set 桔梗
@@ -2131,9 +2131,9 @@
     line_set 「ぎゃあああああああああ！！！！」
     sfx_stop 2
 
-    jump_branch1 @49 255
-    jump_branch1 @50 256
-    jump_branch1 @51 257
+    jump_true @49 255
+    jump_true @50 256
+    jump_true @51 257
 
 @49
     name_set 双厳
@@ -2524,9 +2524,9 @@
     name_set 十兵衛
     line_set 「そんな事をいってるのではない」
 
-    jump_branch1 @53 255
-    jump_branch1 @54 256
-    jump_branch1 @55 257
+    jump_true @53 255
+    jump_true @54 256
+    jump_true @55 257
 
 @53
     kgd_layer3_set 0 Kgd\Ky_005.kgd
@@ -2724,9 +2724,9 @@
     line_set 「・・・」
     line_set 「てめぇ・・・」
 
-    jump_branch1 @57 255
-    jump_branch1 @58 256
-    jump_branch1 @59 257
+    jump_true @57 255
+    jump_true @58 256
+    jump_true @59 257
 
 @57
     kgd_layer3_set 3 Kgd\Ky_006.kgd
@@ -2831,9 +2831,9 @@
     line_set 「・・・」
     line_set 「時間がほしいということは、まだ何かすることがあるということか？」
 
-    jump_branch1 @61 255
-    jump_branch1 @62 256
-    jump_branch1 @63 257
+    jump_true @61 255
+    jump_true @62 256
+    jump_true @63 257
 
 @61
     kgd_layer3_set 0 Kgd\Ky_007.kgd
@@ -2950,8 +2950,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @65 258
-    section_jump_branch1 258
+    jump_true @65 258
+    flag_true 258
 
     name_set 十兵衛
     line_set 「・・・おかしいと思わんか？」
@@ -2982,8 +2982,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @68 259
-    section_jump_branch1 259
+    jump_true @68 259
+    flag_true 259
 
     name_set 十兵衛
     line_set 「・・・」
@@ -2998,9 +2998,9 @@
     line_set しかし、ここから見える淡島はなぜか違うように見える。
 
     adv_on
-    jump_branch1 @69 255
-    jump_branch1 @70 256
-    jump_branch1 @71 257
+    jump_true @69 255
+    jump_true @70 256
+    jump_true @71 257
 
 @69
     name_set 桔梗
@@ -3031,9 +3031,9 @@
     name_set 十兵衛
     line_set 「たぶんあれは淡島ではないだろうな・・・」
 
-    jump_branch1 @73 255
-    jump_branch1 @74 256
-    jump_branch1 @75 257
+    jump_true @73 255
+    jump_true @74 256
+    jump_true @75 257
 
 @73
     name_set 桔梗
@@ -3083,9 +3083,9 @@
     line_set 「イルとスイ」
     line_set 「入姫神と出姫神・・・」
 
-    jump_branch1 @77 255
-    jump_branch1 @78 256
-    jump_branch1 @79 257
+    jump_true @77 255
+    jump_true @78 256
+    jump_true @79 257
 
 @77
     name_set 桔梗
@@ -3135,9 +3135,9 @@
     line_set 「それが淡島だ」
     line_set 「淡島は淡炎島と対になっている」
 
-    jump_branch1 @81 255
-    jump_branch1 @82 256
-    jump_branch1 @83 257
+    jump_true @81 255
+    jump_true @82 256
+    jump_true @83 257
 
 @81
     name_set 桔梗
@@ -3179,9 +3179,9 @@
     line_set 「ここは淡炎島ではない」
     line_set 「淡島だ」
 
-    jump_branch1 @85 255
-    jump_branch1 @86 256
-    jump_branch1 @87 257
+    jump_true @85 255
+    jump_true @86 256
+    jump_true @87 257
 
 @85
     name_set 桔梗
@@ -3211,9 +3211,9 @@
     line_set 「淡島ってのは形がない島だ」
     line_set 「つまり、霊体みたいな島だろ」
 
-    jump_branch1 @89 255
-    jump_branch1 @90 256
-    jump_branch1 @91 257
+    jump_true @89 255
+    jump_true @90 256
+    jump_true @91 257
 
 @89
     name_set 桔梗
@@ -3433,8 +3433,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @96 260
-    section_jump_branch1 260
+    jump_true @96 260
+    flag_true 260
 
     nvl_on
     line_set 屋敷へと通じる道。
@@ -3454,10 +3454,10 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @98 261
-    section_jump_branch1 261
+    jump_true @98 261
+    flag_true 261
 
     nvl_on
     line_set 無人の村には人の気配などまったく感じられない。
@@ -3479,12 +3479,12 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @100 262
-    section_jump_branch1 262
+    jump_true @100 262
+    flag_true 262
 
-    jump_branch1 @101 255
-    jump_branch1 @102 256
-    jump_branch1 @103 257
+    jump_true @101 255
+    jump_true @102 256
+    jump_true @103 257
 
 @101
     name_set 桔梗
@@ -3740,11 +3740,11 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch1 @104 255
-    jump_branch1 @105 256
-    jump_branch1 @106 257
+    jump_true @104 255
+    jump_true @105 256
+    jump_true @106 257
 
 @104
     name_set 桔梗
@@ -3809,9 +3809,9 @@
     name_set 双厳
     line_set 「間抜けな殺され方しなければな・・・」
 
-    jump_branch1 @108 255
-    jump_branch1 @109 256
-    jump_branch1 @110 257
+    jump_true @108 255
+    jump_true @109 256
+    jump_true @110 257
 
 @108
     name_set 十兵衛
@@ -3880,9 +3880,9 @@
     name_set 双厳
     line_set 「なら・・・」
 
-    jump_branch1 @112 255
-    jump_branch1 @113 256
-    jump_branch1 @114 257
+    jump_true @112 255
+    jump_true @113 256
+    jump_true @114 257
 
 @112
     jump_choice @115 ◆桔梗は俺と来い

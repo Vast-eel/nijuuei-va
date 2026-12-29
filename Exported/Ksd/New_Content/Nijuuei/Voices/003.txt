@@ -12,14 +12,14 @@
     kgd_layer2_fade_unk 1
 
 @0
-    jump_branch2 @1 10
-    jump_branch2 @1 16
-    jump_branch2 @1 18
+    jump_false @1 10
+    jump_false @1 16
+    jump_false @1 18
     jump_auto @2
 
 @1
-    jump_branch2 @3 0
-    section_jump_branch1 0
+    jump_false @3 0
+    flag_true 0
 
     nvl_on
     line_set 阿波路家が用意した双厳の部屋だ。
@@ -28,7 +28,7 @@
     adv_on
 
 @3
-    jump_branch1 @4 20
+    jump_true @4 20
     jump_choice @5 ◆見る
     jump_choice @6 ◆廊下へ移動
     nvl_line_clear
@@ -37,7 +37,7 @@
     jump_choice @6 ◆廊下へ移動
 
 @5
-    section_jump_branch1 20
+    flag_true 20
 
     nvl_on
     line_set 双厳は部屋を見渡した。
@@ -60,14 +60,14 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @7 1
+    jump_true @7 1
     nvl_on
     line_set 双厳は廊下に出てみる。
     line_set あいかわらず広い屋敷だ。
     line_set 廊下はずっと奥まで続いている。
 
     adv_on
-    section_jump_branch1 1
+    flag_true 1
 
     jump_auto @8
 
@@ -89,9 +89,9 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @12 3
-    jump_branch1 @13 2
-    section_jump_branch1 2
+    jump_true @12 3
+    jump_true @13 2
+    flag_true 2
 
     nvl_on
     line_set 双厳は大広間に入る。
@@ -112,7 +112,7 @@
     jump_auto @14
 
 @13
-    section_jump_branch1 3
+    flag_true 3
 
     nvl_on
     line_set 双厳は大広間に入る。
@@ -143,10 +143,10 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
-    jump_branch1 @15 4
-    section_jump_branch1 4
+    jump_true @15 4
+    flag_true 4
 
     nvl_on
     line_set 双厳は屋敷の玄関をくぐり、
@@ -186,8 +186,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @19 5
-    section_jump_branch1 5
+    jump_true @19 5
+    flag_true 5
 
     nvl_on
     line_set 「やはりこの道、島の頂に通じる道らしいな」
@@ -198,7 +198,7 @@
     jump_auto @20
 
 @19
-    jump_branch2 @21 19
+    jump_false @21 19
     nvl_on
     line_set 屋敷からさらに山頂に向かう道を双厳は行く。
     line_set それなりに勾配がある坂は、登る者の足を何倍にも重く感じさせる。
@@ -232,10 +232,10 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch2 19
+    flag_false 19
 
-    jump_branch1 @23 6
-    section_jump_branch1 6
+    jump_true @23 6
+    flag_true 6
 
     nvl_on
     line_set 「ふぅ・・・」
@@ -268,10 +268,10 @@
     adv_on
 
 @24
-    jump_branch2 @25 7
-    jump_branch2 @26 8
-    jump_branch2 @25 9
-    jump_branch1 @27 9
+    jump_false @25 7
+    jump_false @26 8
+    jump_false @25 9
+    jump_true @27 9
 
 @25
     jump_choice @28 ◆見る
@@ -289,9 +289,9 @@
     jump_choice @17 ◆山道へ移動
 
 @28
-    jump_branch1 @31 7
-    jump_branch1 @32 8
-    section_jump_branch1 7
+    jump_true @31 7
+    jump_true @32 8
+    flag_true 7
 
     nvl_on
     line_set 「凄いな・・・」
@@ -319,14 +319,14 @@
     jump_auto @24
 
 @31
-    jump_branch1 @32 8
+    jump_true @32 8
     name_set 双厳
     line_set 「でかいな・・・」
 
     jump_auto @24
 
 @32
-    section_jump_branch1 9
+    flag_true 9
     line_set 「？」
     line_set 「この大岩・・・」
     line_set 「登れるようだな・・・」
@@ -340,7 +340,7 @@
     jump_auto @24
 
 @29
-    section_jump_branch1 8
+    flag_true 8
 
     nvl_on
     line_set 双厳はこの大岩の事を考えてみた。
@@ -424,7 +424,7 @@
     jump_auto @24
 
 @30
-    jump_branch1 @33 10
+    jump_true @33 10
     kgd_layer1_fx 0
     kgd_layer1_blackout
     kgd_layer2_clear
@@ -438,7 +438,7 @@
     kgd_layer1_fadein
     kgd_layer1_display
     kgd_layer1_fx 1
-    section_jump_branch1 10
+    flag_true 10
 
     name_set 双厳
     line_set 「すげぇなぁ」
@@ -501,8 +501,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @36 11
-    section_jump_branch1 11
+    jump_true @36 11
+    flag_true 11
 
     nvl_on
     line_set 阿波路の屋敷から下る道。
@@ -531,8 +531,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @39 12
-    section_jump_branch1 12
+    jump_true @39 12
+    flag_true 12
 
     nvl_on
     line_set 双厳は村にでる。
@@ -571,8 +571,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @43 13
-    section_jump_branch1 13
+    jump_true @43 13
+    flag_true 13
 
     nvl_on
     line_set 「港だ・・・」
@@ -606,8 +606,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @45 14
-    section_jump_branch1 14
+    jump_true @45 14
+    flag_true 14
 
     nvl_on
     line_set ここもやはり鳥居に埋め尽くされている。
@@ -634,8 +634,8 @@
     adv_on
 
 @46
-    jump_branch1 @47 16
-    jump_branch1 @48 15
+    jump_true @47 16
+    jump_true @48 15
     jump_choice @49 ◆見る
     jump_choice @38 ◆村へ移動
     jump_choice @42 ◆港へ移動
@@ -656,8 +656,8 @@
     jump_choice @50 ◆物見やぐらへ移動
 
 @49
-    jump_branch1 @52 15
-    section_jump_branch1 15
+    jump_true @52 15
+    flag_true 15
 
     nvl_on
     line_set 双厳はその辺に建てられている鳥居を観察していく。
@@ -679,7 +679,7 @@
     jump_auto @46
 
 @51
-    section_jump_branch1 16
+    flag_true 16
 
     nvl_on
     line_set 「うわさ通りだな・・・」
@@ -809,8 +809,8 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch1 @53 17
-    section_jump_branch1 17
+    jump_true @53 17
+    flag_true 17
 
     nvl_on
     line_set 砂浜の海岸をさらに奥にすすむと切り立った崖の上にでた。
@@ -839,7 +839,7 @@
     adv_on
 
 @54
-    jump_branch1 @55 18
+    jump_true @55 18
     jump_choice @56 ◆見る
     jump_choice @41 ◆海岸へ移動
     nvl_line_clear
@@ -848,7 +848,7 @@
     jump_choice @41 ◆海岸へ移動
 
 @56
-    section_jump_branch1 18
+    flag_true 18
 
     nvl_on
     line_set 双厳はその石垣を近くで観察することにした。

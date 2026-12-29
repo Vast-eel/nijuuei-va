@@ -43,12 +43,12 @@ opcodes_nijuuei = {
 
     # -- Progression flags --
     # 0 = sae, 1 = fuurei, 4 = kikyou, 5 = mikoto
-    0x1F: ('h',  "section_jump_branch1"),
-    0x20: ('h',  "section_jump_branch2"),
+    0x1F: ('h',  "flag_true"),
+    0x20: ('h',  "flag_false"),
     0x21: ('h',  "gallery_unlock"),
     #0x22: ('',  "unused?"),
-    0x23: ('IH',  "jump_branch1"),
-    0x24: ('IH',  "jump_branch2"),
+    0x23: ('IH',  "jump_true"),
+    0x24: ('IH',  "jump_false"),
     0x25: ('h',  "affection_plus"),
     0x26: ('h',  "affection_minus"),
     0x27: ('h',  "affection_ecchi"), # used only in 036 for mikoto

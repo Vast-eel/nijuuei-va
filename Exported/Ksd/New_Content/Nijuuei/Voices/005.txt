@@ -173,7 +173,7 @@
     kgd_layer3_set 0 Kgd\Sh_001.kgd
     kgd_layer3_param 0 48 0 0 0 704 600
     kgd_layer3_display 0
-    section_jump_branch1 25
+    flag_true 25
 
     nvl_on
     line_set ‘oŒµ‚ª‘åLŠÔ‚ğ”`‚¢‚Ä‚İ‚é‚Æ‚»‚±‚É‚ÍAu”T‚ª‚¢‚½B
@@ -1108,7 +1108,7 @@
     kgd_layer2_crossfade 0
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
-    section_jump_branch1 19
+    flag_true 19
 
     nvl_on
     line_set ˆ¢”g˜H‰Æ‚Ì‰®•~‚Ì‘O‚¾B
@@ -1125,7 +1125,7 @@
     kgd_layer2_fadein
     kgd_layer2_fade_unk 1
 
-    jump_branch2 @11 19
+    jump_false @11 19
     nvl_on
     line_set ‰®•~‚©‚ç‚³‚ç‚ÉR’¸‚ÉŒü‚©‚¤“¹‚ğ‘oŒµ‚Ís‚­B
     line_set ‚»‚ê‚È‚è‚ÉŒù”z‚ª‚ ‚éâ‚ÍA“o‚éÒ‚Ì‘«‚ğ‰½”{‚É‚àd‚­Š´‚¶‚³‚¹‚éB
@@ -1169,7 +1169,7 @@
     line_set ‘oŒµ‚Í‘åŠâ‚É‚Â‚¢‚½B
 
     adv_on
-    section_jump_branch2 19
+    flag_false 19
 
 @16
     jump_choice @14 Ÿ“o‚é
